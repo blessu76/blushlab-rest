@@ -6,7 +6,7 @@ lang: en
 category: devlog
 keywords: Blushlab
 ---
-Makeup Studio gives you seven kinds of tools: shadow, liner, lashes, blush, lip, brows and lenses. You apply them step by step.
+Makeup Studio gives you seven kinds of tools: shadow, liner, lashes, blush, lip, brows and lenses. You apply them step by step. Blushlab is in development for iOS and Android.
 
 My Face uses the same tools on your own photo. In the current build, it is handled only on your device.
 

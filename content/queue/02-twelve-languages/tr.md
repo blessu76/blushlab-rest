@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Blushlab 12 dilde hazırlanıyor: İngilizce, Korece, Japonca, Geleneksel Çince, İspanyolca, Brezilya Portekizcesi, Fransızca, Almanca, Endonezce, Tayca, Vietnamca ve Türkçe.
+Blushlab 12 dilde hazırlanıyor: İngilizce, Korece, Japonca, Geleneksel Çince, İspanyolca, Brezilya Portekizcesi, Fransızca, Almanca, Endonezce, Tayca, Vietnamca ve Türkçe. Blushlab, iOS ve Android için geliştiriliyor.
 
 Bu site ve günlük de aynı listeyi izliyor. İngilizce ve Korece özgün metinlerdir, diğer diller İngilizcenin çevirisidir.
 

@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Blushlab 沒有廣告。我們希望你花在遊戲上的時間是用來化妝,而不是用來關掉彈出視窗。
+Blushlab 沒有廣告。我們希望你花在遊戲上的時間是用來化妝,而不是用來關掉彈出視窗。Blushlab 正在為 iOS 和 Android 開發。
 
 遊戲仍在開發中,等成形後我們會再分享更多。
 

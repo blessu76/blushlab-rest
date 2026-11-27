@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Blushlab đang được chuẩn bị bằng 12 ngôn ngữ: Anh, Hàn, Nhật, Trung phồn thể, Tây Ban Nha, Bồ Đào Nha (Brazil), Pháp, Đức, Indonesia, Thái, Việt và Thổ Nhĩ Kỳ.
+Blushlab đang được chuẩn bị bằng 12 ngôn ngữ: Anh, Hàn, Nhật, Trung phồn thể, Tây Ban Nha, Bồ Đào Nha (Brazil), Pháp, Đức, Indonesia, Thái, Việt và Thổ Nhĩ Kỳ. Blushlab đang được phát triển cho iOS và Android.
 
 Trang web này và nhật ký cũng theo cùng danh sách. Tiếng Anh và tiếng Hàn là bản gốc, các ngôn ngữ còn lại là bản dịch từ tiếng Anh.
 

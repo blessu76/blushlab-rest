@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Das Makeup Studio bietet sieben Arten von Werkzeugen: Lidschatten, Eyeliner, Wimpern, Rouge, Lippenstift, Augenbrauen und Linsen. Du trägst sie Schritt für Schritt auf.
+Das Makeup Studio bietet sieben Arten von Werkzeugen: Lidschatten, Eyeliner, Wimpern, Rouge, Lippenstift, Augenbrauen und Linsen. Du trägst sie Schritt für Schritt auf. Blushlab wird für iOS und Android entwickelt.
 
 My Face nutzt dieselben Werkzeuge auf deinem eigenen Foto. In der aktuellen Version wird es nur auf deinem Gerät verarbeitet.
 

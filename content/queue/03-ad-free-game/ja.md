@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Blushlabには広告がありません。過ごす時間がポップアップを閉じることではなく、メイクのために使われてほしいからです。
+Blushlabには広告がありません。過ごす時間がポップアップを閉じることではなく、メイクのために使われてほしいからです。BlushlabはiOSとAndroid向けに開発中です。
 
 ゲームはまだ開発中です。形になってきたらまたお知らせします。
 

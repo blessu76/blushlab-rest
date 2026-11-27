@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Blushlab no tiene anuncios. Queremos que el tiempo que pases con él sea para maquillar, no para cerrar ventanas emergentes.
+Blushlab no tiene anuncios. Queremos que el tiempo que pases con él sea para maquillar, no para cerrar ventanas emergentes. Blushlab está en desarrollo para iOS y Android.
 
 El juego sigue en desarrollo, así que compartiremos más a medida que tome forma.
 

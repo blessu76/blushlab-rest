@@ -6,7 +6,7 @@ lang: en
 category: devlog
 keywords: Blushlab
 ---
-Blushlab has no ads. We want the time you spend with it to be about makeup, not about closing pop-ups.
+Blushlab has no ads. We want the time you spend with it to be about makeup, not about closing pop-ups. Blushlab is in development for iOS and Android.
 
 The game is still in development, so we will share more as it takes shape.
 

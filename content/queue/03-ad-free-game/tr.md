@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Blushlab'da reklam yok. Oyunla geçirdiğiniz zamanın açılır pencereleri kapatmakla değil, makyajla geçmesini istiyoruz.
+Blushlab'da reklam yok. Oyunla geçirdiğiniz zamanın açılır pencereleri kapatmakla değil, makyajla geçmesini istiyoruz. Blushlab, iOS ve Android için geliştiriliyor.
 
 Oyun hâlâ geliştiriliyor; şekillendikçe daha fazlasını paylaşacağız.
 

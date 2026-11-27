@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Blushlab wird in 12 Sprachen vorbereitet: Englisch, Koreanisch, Japanisch, Traditionelles Chinesisch, Spanisch, Brasilianisches Portugiesisch, Französisch, Deutsch, Indonesisch, Thai, Vietnamesisch und Türkisch.
+Blushlab wird in 12 Sprachen vorbereitet: Englisch, Koreanisch, Japanisch, Traditionelles Chinesisch, Spanisch, Brasilianisches Portugiesisch, Französisch, Deutsch, Indonesisch, Thai, Vietnamesisch und Türkisch. Blushlab wird für iOS und Android entwickelt.
 
 Diese Website und das Journal folgen derselben Liste. Englisch und Koreanisch sind die Originaltexte, die übrigen Sprachen sind Übersetzungen des englischen Textes.
 

@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Blushlab không có quảng cáo. Chúng tôi muốn thời gian bạn dành cho game là để trang điểm, chứ không phải để tắt cửa sổ bật lên.
+Blushlab không có quảng cáo. Chúng tôi muốn thời gian bạn dành cho game là để trang điểm, chứ không phải để tắt cửa sổ bật lên. Blushlab đang được phát triển cho iOS và Android.
 
 Game vẫn đang được phát triển, nên chúng tôi sẽ chia sẻ thêm khi game thành hình.
 

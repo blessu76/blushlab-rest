@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Blushlab hat keine Werbung. Die Zeit mit dem Spiel soll dem Make-up gehören und nicht dem Wegklicken von Pop-ups.
+Blushlab hat keine Werbung. Die Zeit mit dem Spiel soll dem Make-up gehören und nicht dem Wegklicken von Pop-ups. Blushlab wird für iOS und Android entwickelt.
 
 Das Spiel ist noch in Entwicklung; wir berichten mehr, sobald es Gestalt annimmt.
 

@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Makeup Studio size yedi çeşit araç sunar: far, eyeliner, kirpik, allık, ruj, kaş ve lens. Bunları adım adım uygularsınız.
+Makeup Studio size yedi çeşit araç sunar: far, eyeliner, kirpik, allık, ruj, kaş ve lens. Bunları adım adım uygularsınız. Blushlab, iOS ve Android için geliştiriliyor.
 
 My Face aynı araçları kendi fotoğrafınızda kullanır. Mevcut sürümde fotoğraf yalnızca cihazınızda işlenir.
 

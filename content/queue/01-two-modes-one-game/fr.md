@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Blushlab réunit deux modes. Dans Makeup Studio, vous appliquez ombre à paupières, eye-liner, cils, blush, rouge à lèvres, sourcils et lentilles sur un personnage. Dans My Face, vous utilisez les mêmes outils sur votre propre photo.
+Blushlab réunit deux modes. Dans Makeup Studio, vous appliquez ombre à paupières, eye-liner, cils, blush, rouge à lèvres, sourcils et lentilles sur un personnage. Dans My Face, vous utilisez les mêmes outils sur votre propre photo. Blushlab est en cours de développement pour iOS et Android.
 
 Dans la version actuelle, les photos ne sont traitées que sur votre appareil. Le jeu ne contient aucune publicité.
 

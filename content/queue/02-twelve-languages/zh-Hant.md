@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Blushlab 正以 12 種語言準備中:英文、韓文、日文、繁體中文、西班牙文、巴西葡萄牙文、法文、德文、印尼文、泰文、越南文與土耳其文。
+Blushlab 正以 12 種語言準備中:英文、韓文、日文、繁體中文、西班牙文、巴西葡萄牙文、法文、德文、印尼文、泰文、越南文與土耳其文。Blushlab 正在為 iOS 和 Android 開發。
 
 本網站與日誌也採用同一份語言清單。英文與韓文為原文,其他語言是英文的翻譯。
 

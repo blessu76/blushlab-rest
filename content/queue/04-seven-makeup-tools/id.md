@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Makeup Studio memberimu tujuh jenis alat: eyeshadow, eyeliner, bulu mata, blush, lipstik, alis, dan lensa. Kamu memakainya langkah demi langkah.
+Makeup Studio memberimu tujuh jenis alat: eyeshadow, eyeliner, bulu mata, blush, lipstik, alis, dan lensa. Kamu memakainya langkah demi langkah. Blushlab sedang dikembangkan untuk iOS dan Android.
 
 My Face memakai alat yang sama pada fotomu sendiri. Di versi saat ini, foto hanya diproses di perangkatmu.
 

@@ -81,7 +81,9 @@ class JsonLd(unittest.TestCase):
             self.assertIn("<h2>", f.read_text(encoding="utf-8"))
 
     def test_first_paragraph_names_game_and_platform(self):
-        for src in sorted((REPO / "content" / "journal").glob("*/*.md")):
+        sources = [src for section in ("journal", "queue")
+                   for src in (REPO / "content" / section).glob("*/*.md")]
+        for src in sorted(sources):
             _, body = bs.parse_front(src.read_text(encoding="utf-8"))
             first = body.split("\n\n")[0]
             self.assertRegex(first, r"Blushlab|블러쉬랩", src)

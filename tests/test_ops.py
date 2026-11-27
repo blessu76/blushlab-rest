@@ -12,24 +12,32 @@ from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from helpers import REPO, build, jsonld, make_site  # noqa: E402
+from helpers import REPO, bs, build, jsonld, make_site, post_text  # noqa: E402
 
 sys.path.insert(0, str(REPO / "ops"))
 import slot_gate as sg  # noqa: E402
 
 D = dt.date
+QUEUE_SLUGS = ("fixture-first", "fixture-second", "fixture-third")
 
 # every test records macOS notices here instead of calling osascript
 NOTES = []
 sg.notify = lambda title, msg: NOTES.append((title, msg))
 
 
+def populate_queue(root, count):
+    for index, slug in enumerate(QUEUE_SLUGS[:count], start=1):
+        entry = root / "content" / "queue" / ("%02d-%s" % (index, slug))
+        entry.mkdir(parents=True)
+        for lang in sg.LANGS:
+            (entry / (lang + ".md")).write_text(
+                post_text(slug, lang, slug, extra="copy_review: iris\n"), encoding="utf-8")
+
+
 def fake_repo(n_queue=3):
-    """a temp 'repo' holding only content/journal + content/queue copied from the real tree (12 languages each)."""
+    """An isolated queue whose contents stay stable while real journal posts are published."""
     root = Path(tempfile.mkdtemp(prefix="blushlab-ops-"))
-    qs = sorted((REPO / "content" / "queue").iterdir())[:n_queue]
-    for d in qs:
-        shutil.copytree(d, root / "content" / "queue" / d.name)
+    populate_queue(root, n_queue)
     (root / "content" / "journal").mkdir(parents=True)
     return root
 
@@ -113,7 +121,7 @@ class OnePostADayTest(unittest.TestCase):
         h, m = map(int, slot.split(":"))
         g.now_fn = lambda: dt.datetime(2026, 11, 20, h, m, tzinfo=sg.KST)
         self.assertEqual(g.tick()[0], "published-now")
-        text = (repo / "content" / "journal" / "two-modes-one-game" / "en.md").read_text(encoding="utf-8")
+        text = (repo / "content" / "journal" / QUEUE_SLUGS[0] / "en.md").read_text(encoding="utf-8")
         self.assertIn("published: 2026-11-20T%s+09:00" % slot, text)
         self.assertEqual(len(sg.queue_items(repo)), 2)
         for _ in range(3):  # later ticks the same day publish nothing
@@ -185,7 +193,6 @@ class QueueOutOfBuildTest(unittest.TestCase):
 
     def test_real_queue_is_complete_and_unbuilt(self):
         items = sg.queue_items(REPO)
-        self.assertGreaterEqual(len(items), 3)
         sm = (REPO / "sitemap.xml").read_text(encoding="utf-8")
         for d, slug, miss in items:
             self.assertEqual(miss, [], d.name)
@@ -200,15 +207,16 @@ class DatePublishedTimeTest(unittest.TestCase):
         self.assertIn('"datePublished":"2026-11-01T18:00:00+09:00"', html)
         self.assertTrue(jsonld(html))
 
-    def test_real_post_today_has_time_in_post_list_feed_sitemap(self):
-        slug = "naming-blushlab"
-        src = (REPO / "content" / "journal" / slug / "en.md").read_text(encoding="utf-8")
-        self.assertRegex(src, r"(?m)^published: 2026-11-19T\d\d:\d\d\+09:00$")
-        post = (REPO / "journal" / slug / "index.html").read_text(encoding="utf-8")
-        self.assertRegex(post, r'"datePublished":\s*"2026-11-19T\d\d:\d\d:00\+09:00"')
-        self.assertIn("/journal/%s/" % slug, (REPO / "journal" / "index.html").read_text(encoding="utf-8"))
-        self.assertIn("/journal/%s/" % slug, (REPO / "journal" / "feed.xml").read_text(encoding="utf-8"))
-        self.assertIn("/journal/%s/" % slug, (REPO / "sitemap.xml").read_text(encoding="utf-8"))
+    def test_latest_post_appears_in_post_list_feed_sitemap(self):
+        ctx, errors = bs.make_ctx(REPO)
+        self.assertEqual(errors, [])
+        latest = bs.posts_in(ctx, "en")[0]
+        route = bs.path_post("en", latest["slug"])
+        post = (REPO / route.strip("/") / "index.html").read_text(encoding="utf-8")
+        self.assertIn('"datePublished":"%s"' % bs.iso_time(latest), post)
+        self.assertIn(route, (REPO / "journal" / "index.html").read_text(encoding="utf-8"))
+        self.assertIn(route, (REPO / "journal" / "feed.xml").read_text(encoding="utf-8"))
+        self.assertIn(route, (REPO / "sitemap.xml").read_text(encoding="utf-8"))
 
 
 class SlotWindowTest(unittest.TestCase):
@@ -286,8 +294,7 @@ class GitPublishTest(unittest.TestCase):
         _git(self.tmp, "init", "-q", "-b", "main", str(self.work))
         _git(self.work, "config", "user.name", "test")
         _git(self.work, "config", "user.email", "test@example.invalid")
-        for d in sorted((REPO / "content" / "queue").iterdir())[:3]:
-            shutil.copytree(str(d), str(self.work / "content" / "queue" / d.name))
+        populate_queue(self.work, 3)
         (self.work / "content" / "journal").mkdir(parents=True)
         (self.work / "content" / "journal" / ".gitkeep").write_text("")
         (self.work / "scripts").mkdir()
@@ -489,7 +496,7 @@ class GitPublishTest(unittest.TestCase):
         _git(self.work, "reset", "-q", "--hard", "HEAD~1")
         status, slug = sg.publish_one(self.work, D(2026, 11, 20), "13:15", remote="origin")
         self.assertEqual(status, "already")
-        self.assertEqual(slug, "two-modes-one-game")
+        self.assertEqual(slug, QUEUE_SLUGS[0])
         self.assertEqual(self.status(), "")  # nothing written, nothing staged
         self.assertEqual(sorted(p.name for p in (self.work / "content" / "journal").iterdir()), [".gitkeep"])
         self.assertEqual(len(sg.queue_items(self.work)), 3)  # this clone's queue untouched

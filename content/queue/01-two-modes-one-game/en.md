@@ -6,7 +6,7 @@ lang: en
 category: devlog
 keywords: Blushlab
 ---
-Blushlab combines two modes. Makeup Studio lets you apply shadow, liner, lashes, blush, lip, brows and lenses to a character. My Face lets you use the same tools on your own photo.
+Blushlab combines two modes. Makeup Studio lets you apply shadow, liner, lashes, blush, lip, brows and lenses to a character. My Face lets you use the same tools on your own photo. Blushlab is in development for iOS and Android.
 
 In the current build, photos are handled only on your device. The game has no ads.
 

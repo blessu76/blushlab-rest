@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Makeup Studio te da siete tipos de herramientas: sombra, delineador, pestañas, rubor, labial, cejas y lentes. Las aplicas paso a paso.
+Makeup Studio te da siete tipos de herramientas: sombra, delineador, pestañas, rubor, labial, cejas y lentes. Las aplicas paso a paso. Blushlab está en desarrollo para iOS y Android.
 
 My Face usa las mismas herramientas en tu propia foto. En la versión actual, se procesa solo en tu dispositivo.
 

@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Makeup Studio propose sept types d'outils : ombre à paupières, eye-liner, cils, blush, rouge à lèvres, sourcils et lentilles. Vous les appliquez étape par étape.
+Makeup Studio propose sept types d'outils : ombre à paupières, eye-liner, cils, blush, rouge à lèvres, sourcils et lentilles. Vous les appliquez étape par étape. Blushlab est en cours de développement pour iOS et Android.
 
 My Face utilise les mêmes outils sur votre propre photo. Dans la version actuelle, elle n'est traitée que sur votre appareil.
 

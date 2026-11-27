@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Blushlab iki modu birleştiriyor. Makeup Studio'da bir karaktere far, eyeliner, kirpik, allık, ruj, kaş ve lens uygularsınız. My Face'te aynı araçları kendi fotoğrafınızda kullanırsınız.
+Blushlab iki modu birleştiriyor. Makeup Studio'da bir karaktere far, eyeliner, kirpik, allık, ruj, kaş ve lens uygularsınız. My Face'te aynı araçları kendi fotoğrafınızda kullanırsınız. Blushlab, iOS ve Android için geliştiriliyor.
 
 Mevcut sürümde fotoğraflar yalnızca cihazınızda işlenir. Oyunda reklam yoktur.
 
