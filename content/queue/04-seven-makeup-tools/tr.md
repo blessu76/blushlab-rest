@@ -1,5 +1,5 @@
 ---
-title: Bir yüz için yedi araç
+title: Makyaj stüdyosundaki araçlar
 description: Makeup Studio'daki araçlar, farlardan lenslere.
 slug: seven-makeup-tools
 lang: tr
@@ -7,19 +7,19 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Makeup Studio size yedi çeşit araç sunar: far, eyeliner, kirpik, allık, ruj, kaş ve lens. Bunları adım adım uygularsınız. Blushlab, iOS ve Android için geliştiriliyor.
+Makyaj stüdyosunda far, eyeliner, kirpik, allık, ruj, kaş ve lens rengi gibi seçenekleri deneyebilirsin. Bunları adım adım uygulayabilirsin. Blushlab, iOS ve Android için geliştiriliyor.
 
-My Face aynı araçları kendi fotoğrafınızda kullanır. Mevcut sürümde fotoğraf yalnızca cihazınızda işlenir.
+Yüzüm modunda far ve allık gibi araçları kendi fotoğrafında kullanabilirsin. Lens rengi yalnızca makyaj stüdyosunda seçilebilir. Mevcut sürümde fotoğraf yalnızca cihazında işlenir.
 
 ## Sık sorulan sorular
 
-### Makeup Studio'da hangi araçlar var?
+### Makyaj stüdyosunda hangi araçlar var?
 
-Far, eyeliner, kirpik, allık, ruj, kaş ve lens.
+Far, eyeliner, kirpik, allık, ruj, kaş ve lens rengi gibi seçenekleri kullanabilirsin.
 
-### Bunları kendi fotoğrafımda kullanabilir miyim?
+### Kendi fotoğrafımda hangi araçları kullanabilirim?
 
-Evet, My Face'te. Mevcut sürümde fotoğraf yalnızca cihazınızda işlenir.
+Yüzüm modunda far ve allık gibi araçları kendi fotoğrafında kullanabilirsin. Lens rengi yalnızca makyaj stüdyosunda seçilebilir. Mevcut sürümde fotoğraf yalnızca cihazında işlenir.
 
 ### Blushlab çıktı mı?
 

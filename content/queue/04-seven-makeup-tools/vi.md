@@ -1,5 +1,5 @@
 ---
-title: Bảy công cụ cho một gương mặt
+title: Các công cụ trong Studio trang điểm
 description: Các công cụ trong Makeup Studio, từ phấn mắt đến lens.
 slug: seven-makeup-tools
 lang: vi
@@ -7,19 +7,19 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Makeup Studio có bảy loại công cụ: phấn mắt, kẻ mắt, mi giả, má hồng, son môi, chân mày và lens. Bạn áp dụng từng bước một. Blushlab đang được phát triển cho iOS và Android.
+Trong Studio trang điểm, bạn có thể thử các công cụ như phấn mắt, kẻ mắt, mi giả, má hồng, son môi, chân mày và màu kính áp tròng. Bạn áp dụng từng bước một. Blushlab đang được phát triển cho iOS và Android.
 
-My Face dùng cùng các công cụ đó trên ảnh của chính bạn. Trong bản dựng hiện tại, ảnh chỉ được xử lý trên thiết bị của bạn.
+Trong chế độ Khuôn mặt tôi, bạn có thể dùng phấn mắt, má hồng và các công cụ khác trên ảnh của mình. Chỉ Studio trang điểm mới có tùy chọn màu kính áp tròng. Trong bản dựng hiện tại, ảnh chỉ được xử lý trên thiết bị của bạn.
 
 ## Câu hỏi thường gặp
 
-### Makeup Studio có những công cụ nào?
+### Studio trang điểm có những công cụ nào?
 
-Phấn mắt, kẻ mắt, mi giả, má hồng, son môi, chân mày và lens.
+Bạn có thể dùng các công cụ như phấn mắt, kẻ mắt, mi giả, má hồng, son môi, chân mày và màu kính áp tròng.
 
-### Tôi có thể dùng trên ảnh của mình không?
+### Tôi có thể dùng những công cụ nào trên ảnh của mình?
 
-Có, trong My Face. Trong bản dựng hiện tại, ảnh chỉ được xử lý trên thiết bị của bạn.
+Trong chế độ Khuôn mặt tôi, bạn có thể dùng phấn mắt, má hồng và các công cụ khác trên ảnh của mình. Chỉ Studio trang điểm mới có tùy chọn màu kính áp tròng. Trong bản dựng hiện tại, ảnh chỉ được xử lý trên thiết bị của bạn.
 
 ### Blushlab đã phát hành chưa?
 

@@ -1,24 +1,24 @@
 ---
-title: Seven tools for a face
+title: A look at the Makeup Studio tools
 description: The tools in Makeup Studio, from shadow to lenses.
 slug: seven-makeup-tools
 lang: en
 category: devlog
 keywords: Blushlab
 ---
-Makeup Studio gives you seven kinds of tools: shadow, liner, lashes, blush, lip, brows and lenses. You apply them step by step. Blushlab is in development for iOS and Android.
+In Makeup Studio, try tools such as eyeshadow, eyeliner, lashes, blush, lip color, brows and lens colors. You apply them step by step. Blushlab is in development for iOS and Android.
 
-My Face uses the same tools on your own photo. In the current build, it is handled only on your device.
+In My Face, you can use tools such as eyeshadow and blush on your own photo. Lens colors are available in Makeup Studio only. In the current build, the photo is handled only on your device.
 
 ## FAQ
 
 ### Which tools are in Makeup Studio?
 
-Shadow, liner, lashes, blush, lip, brows and lenses.
+You can use tools such as eyeshadow, eyeliner, lashes, blush, lip color, brows and lens colors.
 
-### Can I use them on my own photo?
+### Which tools can I use on my own photo?
 
-Yes, in My Face. In the current build, the photo is handled only on your device.
+In My Face, you can use tools such as eyeshadow and blush on your own photo. Lens colors are available in Makeup Studio only. In the current build, the photo is handled only on your device.
 
 ### Is Blushlab out yet?
 

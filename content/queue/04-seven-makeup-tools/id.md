@@ -1,5 +1,5 @@
 ---
-title: Tujuh alat untuk sebuah wajah
+title: Alat-alat di Studio Rias
 description: Alat-alat di Makeup Studio, dari eyeshadow sampai lensa.
 slug: seven-makeup-tools
 lang: id
@@ -7,19 +7,19 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Makeup Studio memberimu tujuh jenis alat: eyeshadow, eyeliner, bulu mata, blush, lipstik, alis, dan lensa. Kamu memakainya langkah demi langkah. Blushlab sedang dikembangkan untuk iOS dan Android.
+Di Studio Rias, kamu bisa mencoba alat seperti perona mata, eyeliner, bulu mata, perona pipi, lipstik, alis, dan warna lensa. Kamu memakainya langkah demi langkah. Blushlab sedang dikembangkan untuk iOS dan Android.
 
-My Face memakai alat yang sama pada fotomu sendiri. Di versi saat ini, foto hanya diproses di perangkatmu.
+Dalam mode Wajahku, kamu bisa memakai perona mata, perona pipi, dan alat lain pada fotomu. Warna lensa hanya bisa dipilih di Studio Rias. Di versi saat ini, foto hanya diproses di perangkatmu.
 
 ## Pertanyaan umum
 
-### Alat apa saja di Makeup Studio?
+### Alat apa saja yang ada di Studio Rias?
 
-Eyeshadow, eyeliner, bulu mata, blush, lipstik, alis, dan lensa.
+Kamu bisa memakai alat seperti perona mata, eyeliner, bulu mata, perona pipi, lipstik, alis, dan warna lensa.
 
-### Bisakah dipakai pada fotoku sendiri?
+### Alat apa saja yang bisa kupakai pada fotoku sendiri?
 
-Bisa, di My Face. Di versi saat ini, foto hanya diproses di perangkatmu.
+Dalam mode Wajahku, kamu bisa memakai perona mata, perona pipi, dan alat lain pada fotomu. Warna lensa hanya bisa dipilih di Studio Rias. Di versi saat ini, foto hanya diproses di perangkatmu.
 
 ### Apakah Blushlab sudah dirilis?
 

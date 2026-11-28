@@ -1,5 +1,5 @@
 ---
-title: Sete ferramentas para um rosto
+title: Ferramentas do Estúdio de maquiagem
 description: As ferramentas do Makeup Studio, da sombra às lentes.
 slug: seven-makeup-tools
 lang: pt-BR
@@ -7,19 +7,19 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-O Makeup Studio oferece sete tipos de ferramentas: sombra, delineador, cílios, blush, batom, sobrancelhas e lentes. Você as aplica passo a passo. Blushlab está em desenvolvimento para iOS e Android.
+No Estúdio de maquiagem, você pode experimentar ferramentas como sombra, delineador, cílios, blush, batom, sobrancelhas e cores de lentes. Você as aplica passo a passo. Blushlab está em desenvolvimento para iOS e Android.
 
-O My Face usa as mesmas ferramentas na sua própria foto. Na versão atual, ela é processada apenas no seu dispositivo.
+No modo Meu rosto, você pode usar ferramentas como sombra e blush na sua própria foto. As cores das lentes só podem ser escolhidas no Estúdio de maquiagem. Na versão atual, a foto é processada apenas no seu dispositivo.
 
 ## Perguntas frequentes
 
-### Quais ferramentas existem no Makeup Studio?
+### Quais ferramentas existem no Estúdio de maquiagem?
 
-Sombra, delineador, cílios, blush, batom, sobrancelhas e lentes.
+Você pode usar ferramentas como sombra, delineador, cílios, blush, batom, sobrancelhas e cores de lentes.
 
-### Posso usá-las na minha própria foto?
+### Quais ferramentas posso usar na minha própria foto?
 
-Sim, no My Face. Na versão atual, a foto é processada apenas no seu dispositivo.
+No modo Meu rosto, você pode usar ferramentas como sombra e blush na sua própria foto. As cores das lentes só podem ser escolhidas no Estúdio de maquiagem. Na versão atual, a foto é processada apenas no seu dispositivo.
 
 ### O Blushlab já foi lançado?
 

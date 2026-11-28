@@ -7,7 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 ---
-Blushlab disiapkan dalam 12 bahasa: Inggris, Korea, Jepang, Mandarin Tradisional, Spanyol, Portugis Brasil, Prancis, Jerman, Indonesia, Thai, Vietnam, dan Turki. Blushlab sedang dikembangkan untuk iOS dan Android.
+Blushlab disiapkan dalam 12 bahasa: Inggris, Korea, Jepang, Tionghoa beraksara tradisional, Spanyol, Portugis Brasil, Prancis, Jerman, Indonesia, Thai, Vietnam, dan Turki. Blushlab sedang dikembangkan untuk iOS dan Android.
 
 Situs ini dan jurnalnya mengikuti daftar yang sama. Bahasa Inggris dan Korea adalah teks asli, sedangkan bahasa lainnya adalah terjemahan dari bahasa Inggris.
 
@@ -15,7 +15,7 @@ Situs ini dan jurnalnya mengikuti daftar yang sama. Bahasa Inggris dan Korea ada
 
 ### Bahasa apa saja yang termasuk?
 
-Inggris, Korea, Jepang, Mandarin Tradisional, Spanyol, Portugis Brasil, Prancis, Jerman, Indonesia, Thai, Vietnam, dan Turki.
+Inggris, Korea, Jepang, Tionghoa beraksara tradisional, Spanyol, Portugis Brasil, Prancis, Jerman, Indonesia, Thai, Vietnam, dan Turki.
 
 ### Teks mana yang asli?
 
