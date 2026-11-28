@@ -5,6 +5,7 @@ slug: two-modes-one-game
 lang: ko
 category: devlog
 keywords: Blushlab
+published: 2026-11-28T17:15+09:00
 ---
 블러쉬랩은 두 모드를 합친 게임입니다. 메이크업 스튜디오에서는 캐릭터에 섀도, 라이너, 속눈썹, 블러셔, 립, 눈썹, 렌즈를 얹고, 마이 페이스에서는 같은 도구를 내 사진에 씁니다. 블러쉬랩은 iOS와 Android용으로 개발 중입니다.
 

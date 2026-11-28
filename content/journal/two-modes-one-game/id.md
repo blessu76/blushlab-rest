@@ -6,6 +6,7 @@ lang: id
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-11-28T17:15+09:00
 ---
 Blushlab menggabungkan dua mode. Di Makeup Studio kamu memakaikan eyeshadow, eyeliner, bulu mata, blush, lipstik, alis, dan lensa pada karakter. Di My Face kamu memakai alat yang sama pada fotomu sendiri. Blushlab sedang dikembangkan untuk iOS dan Android.
 

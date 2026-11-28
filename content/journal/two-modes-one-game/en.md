@@ -5,6 +5,7 @@ slug: two-modes-one-game
 lang: en
 category: devlog
 keywords: Blushlab
+published: 2026-11-28T17:15+09:00
 ---
 Blushlab combines two modes. Makeup Studio lets you apply shadow, liner, lashes, blush, lip, brows and lenses to a character. My Face lets you use the same tools on your own photo. Blushlab is in development for iOS and Android.
 

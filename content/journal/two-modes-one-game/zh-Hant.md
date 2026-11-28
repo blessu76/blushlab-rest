@@ -6,6 +6,7 @@ lang: zh-Hant
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-11-28T17:15+09:00
 ---
 Blushlab 結合了兩種模式。在化妝工作室中,你可以為角色畫上眼影、眼線、睫毛、腮紅、唇彩、眉毛和隱形眼鏡;在「我的臉」中,則可以把同樣的工具用在自己的照片上。Blushlab 正在為 iOS 和 Android 開發。
 

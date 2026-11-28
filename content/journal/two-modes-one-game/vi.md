@@ -6,6 +6,7 @@ lang: vi
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-11-28T17:15+09:00
 ---
 Blushlab kết hợp hai chế độ. Trong Makeup Studio, bạn đánh phấn mắt, kẻ mắt, gắn mi, má hồng, son môi, chân mày và lens cho nhân vật. Trong My Face, bạn dùng những công cụ đó trên chính ảnh của mình. Blushlab đang được phát triển cho iOS và Android.
 

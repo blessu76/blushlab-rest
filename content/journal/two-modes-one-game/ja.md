@@ -6,6 +6,7 @@ lang: ja
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-11-28T17:15+09:00
 ---
 Blushlabは二つのモードを合わせたゲームです。メイクアップスタジオではキャラクターにシャドウ、ライナー、まつげ、チーク、リップ、眉、レンズをのせ、マイフェイスでは同じ道具を自分の写真に使います。BlushlabはiOSとAndroid向けに開発中です。
 

@@ -6,6 +6,7 @@ lang: th
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-11-28T17:15+09:00
 ---
 Blushlab รวมสองโหมดไว้ด้วยกัน ใน Makeup Studio คุณลงอายแชโดว์ อายไลเนอร์ ขนตา บลัชออน ลิป คิ้ว และคอนแทคเลนส์ให้ตัวละคร ส่วนใน My Face คุณใช้เครื่องมือเดียวกันกับรูปถ่ายของตัวเอง Blushlab กำลังพัฒนาสำหรับ iOS และ Android
 
