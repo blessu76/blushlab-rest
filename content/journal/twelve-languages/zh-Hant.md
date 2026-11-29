@@ -6,6 +6,7 @@ lang: zh-Hant
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-11-29T12:00+09:00
 ---
 Blushlab 正以 12 種語言準備中:英文、韓文、日文、繁體中文、西班牙文、巴西葡萄牙文、法文、德文、印尼文、泰文、越南文與土耳其文。Blushlab 正在為 iOS 和 Android 開發。
 

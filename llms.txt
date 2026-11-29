@@ -27,11 +27,13 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (English)
 
+- [Twelve languages from the start](https://blushlab.ipe.rest/journal/twelve-languages/) — 2026-11-29 — Blushlab is being prepared in 12 languages.
 - [Two modes, one game](https://blushlab.ipe.rest/journal/two-modes-one-game/) — 2026-11-28 — Makeup Studio and My Face now live inside a single game.
 - [We settled on the name Blushlab](https://blushlab.ipe.rest/journal/naming-blushlab/) — 2026-11-19 — The working name glowroom became Blushlab. Here is why.
 
 ## Journal posts (한국어)
 
+- [처음부터 열두 개 언어로](https://blushlab.ipe.rest/ko/journal/twelve-languages/) — 2026-11-29 — 블러쉬랩은 12개 언어로 준비하고 있습니다.
 - [두 모드, 한 게임](https://blushlab.ipe.rest/ko/journal/two-modes-one-game/) — 2026-11-28 — 메이크업 스튜디오와 마이 페이스가 한 게임 안에 들어왔습니다.
 - [블러쉬랩으로 이름을 정했습니다](https://blushlab.ipe.rest/ko/journal/naming-blushlab/) — 2026-11-19 — 작업명 glowroom 대신 블러쉬랩으로 확정한 이야기입니다.
 

@@ -5,6 +5,7 @@ slug: twelve-languages
 lang: en
 category: devlog
 keywords: Blushlab
+published: 2026-11-29T12:00+09:00
 ---
 Blushlab is being prepared in 12 languages: English, Korean, Japanese, Traditional Chinese, Spanish, Brazilian Portuguese, French, German, Indonesian, Thai, Vietnamese and Turkish. Blushlab is in development for iOS and Android.
 

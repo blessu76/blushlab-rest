@@ -5,6 +5,7 @@ slug: twelve-languages
 lang: ko
 category: devlog
 keywords: Blushlab
+published: 2026-11-29T12:00+09:00
 ---
 블러쉬랩은 영어, 한국어, 일본어, 중국어 번체, 스페인어, 브라질 포르투갈어, 프랑스어, 독일어, 인도네시아어, 태국어, 베트남어, 튀르키예어 12개 언어로 준비하고 있습니다. 블러쉬랩은 iOS와 Android용으로 개발 중입니다.
 

@@ -6,6 +6,7 @@ lang: ja
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-11-29T12:00+09:00
 ---
 Blushlabは、英語、韓国語、日本語、繁体字中国語、スペイン語、ブラジル・ポルトガル語、フランス語、ドイツ語、インドネシア語、タイ語、ベトナム語、トルコ語の12言語で準備しています。BlushlabはiOSとAndroid向けに開発中です。
 

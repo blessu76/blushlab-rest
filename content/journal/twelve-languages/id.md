@@ -6,6 +6,7 @@ lang: id
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-11-29T12:00+09:00
 ---
 Blushlab disiapkan dalam 12 bahasa: Inggris, Korea, Jepang, Tionghoa beraksara tradisional, Spanyol, Portugis Brasil, Prancis, Jerman, Indonesia, Thai, Vietnam, dan Turki. Blushlab sedang dikembangkan untuk iOS dan Android.
 

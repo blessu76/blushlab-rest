@@ -6,6 +6,7 @@ lang: th
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-11-29T12:00+09:00
 ---
 Blushlab กำลังเตรียมไว้ใน 12 ภาษา ได้แก่ อังกฤษ เกาหลี ญี่ปุ่น จีนตัวเต็ม สเปน โปรตุเกสบราซิล ฝรั่งเศส เยอรมัน อินโดนีเซีย ไทย เวียดนาม และตุรกี Blushlab กำลังพัฒนาสำหรับ iOS และ Android
 
