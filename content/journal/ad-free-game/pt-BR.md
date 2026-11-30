@@ -6,6 +6,7 @@ lang: pt-BR
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-11-30T15:30+09:00
 ---
 O Blushlab não tem anúncios. Queremos que o tempo que você passa com ele seja para maquiar, não para fechar pop-ups. Blushlab está em desenvolvimento para iOS e Android.
 

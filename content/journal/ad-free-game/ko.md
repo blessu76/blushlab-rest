@@ -5,6 +5,7 @@ slug: ad-free-game
 lang: ko
 category: devlog
 keywords: Blushlab
+published: 2026-11-30T15:30+09:00
 ---
 블러쉬랩에는 광고가 없습니다. 함께하는 시간이 팝업을 닫는 일이 아니라 메이크업에 쓰이길 바랍니다. 블러쉬랩은 iOS와 Android용으로 개발 중입니다.
 

@@ -6,6 +6,7 @@ lang: id
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-11-30T15:30+09:00
 ---
 Blushlab tidak memiliki iklan. Kami ingin waktumu bersama game ini dipakai untuk makeup, bukan untuk menutup pop-up. Blushlab sedang dikembangkan untuk iOS dan Android.
 

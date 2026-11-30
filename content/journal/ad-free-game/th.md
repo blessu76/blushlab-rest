@@ -6,6 +6,7 @@ lang: th
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-11-30T15:30+09:00
 ---
 Blushlab ไม่มีโฆษณา เราอยากให้เวลาที่คุณใช้กับเกมเป็นเรื่องของการแต่งหน้า ไม่ใช่การปิดป๊อปอัป Blushlab กำลังพัฒนาสำหรับ iOS และ Android
 

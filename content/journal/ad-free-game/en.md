@@ -5,6 +5,7 @@ slug: ad-free-game
 lang: en
 category: devlog
 keywords: Blushlab
+published: 2026-11-30T15:30+09:00
 ---
 Blushlab has no ads. We want the time you spend with it to be about makeup, not about closing pop-ups. Blushlab is in development for iOS and Android.
 

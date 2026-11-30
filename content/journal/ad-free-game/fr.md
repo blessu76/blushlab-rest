@@ -6,6 +6,7 @@ lang: fr
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-11-30T15:30+09:00
 ---
 Blushlab ne contient aucune publicité. Nous voulons que le temps passé dessus serve à se maquiller, pas à fermer des fenêtres contextuelles. Blushlab est en cours de développement pour iOS et Android.
 
