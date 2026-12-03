@@ -6,6 +6,7 @@ lang: fr
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-12-03T12:15+09:00
 ---
 Dans le Studio de maquillage, vous pouvez essayer des outils comme le fard à paupières, l’eye-liner, les cils, le blush, le rouge à lèvres, les sourcils et les couleurs de lentilles. Vous les appliquez étape par étape. Blushlab est en cours de développement pour iOS et Android.
 

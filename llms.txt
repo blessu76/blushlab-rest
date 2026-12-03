@@ -27,6 +27,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (English)
 
+- [A look at the Makeup Studio tools](https://blushlab.ipe.rest/journal/seven-makeup-tools/) — 2026-12-03 — The tools in Makeup Studio, from shadow to lenses.
 - [A game without ads](https://blushlab.ipe.rest/journal/ad-free-game/) — 2026-11-30 — Blushlab has no ads.
 - [Twelve languages from the start](https://blushlab.ipe.rest/journal/twelve-languages/) — 2026-11-29 — Blushlab is being prepared in 12 languages.
 - [Two modes, one game](https://blushlab.ipe.rest/journal/two-modes-one-game/) — 2026-11-28 — Makeup Studio and My Face now live inside a single game.
@@ -34,6 +35,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (한국어)
 
+- [메이크업 스튜디오 도구 살펴보기](https://blushlab.ipe.rest/ko/journal/seven-makeup-tools/) — 2026-12-03 — 섀도부터 렌즈까지, 메이크업 스튜디오의 도구들입니다.
 - [광고 없는 게임](https://blushlab.ipe.rest/ko/journal/ad-free-game/) — 2026-11-30 — 블러쉬랩에는 광고가 없습니다.
 - [처음부터 열두 개 언어로](https://blushlab.ipe.rest/ko/journal/twelve-languages/) — 2026-11-29 — 블러쉬랩은 12개 언어로 준비하고 있습니다.
 - [두 모드, 한 게임](https://blushlab.ipe.rest/ko/journal/two-modes-one-game/) — 2026-11-28 — 메이크업 스튜디오와 마이 페이스가 한 게임 안에 들어왔습니다.

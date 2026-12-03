@@ -6,6 +6,7 @@ lang: pt-BR
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-12-03T12:15+09:00
 ---
 No Estúdio de maquiagem, você pode experimentar ferramentas como sombra, delineador, cílios, blush, batom, sobrancelhas e cores de lentes. Você as aplica passo a passo. Blushlab está em desenvolvimento para iOS e Android.
 

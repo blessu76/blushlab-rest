@@ -6,6 +6,7 @@ lang: ja
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-12-03T12:15+09:00
 ---
 メイクアップスタジオでは、アイシャドウ、アイライン、まつげ、チーク、リップ、眉、レンズの色などを試せます。ひとつずつ順番にのせていきます。BlushlabはiOSとAndroid向けに開発中です。
 

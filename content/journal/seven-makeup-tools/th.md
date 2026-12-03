@@ -6,6 +6,7 @@ lang: th
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-12-03T12:15+09:00
 ---
 ในสตูดิโอแต่งหน้า คุณลองใช้เครื่องมือต่าง ๆ เช่น อายแชโดว์ อายไลเนอร์ ขนตา บลัชออน ลิป คิ้ว และสีคอนแทคเลนส์ได้ คุณลงทีละขั้นตอน Blushlab กำลังพัฒนาสำหรับ iOS และ Android
 

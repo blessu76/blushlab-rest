@@ -6,6 +6,7 @@ lang: vi
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-12-03T12:15+09:00
 ---
 Trong Studio trang điểm, bạn có thể thử các công cụ như phấn mắt, kẻ mắt, mi giả, má hồng, son môi, chân mày và màu kính áp tròng. Bạn áp dụng từng bước một. Blushlab đang được phát triển cho iOS và Android.
 

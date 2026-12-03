@@ -6,6 +6,7 @@ lang: de
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-12-03T12:15+09:00
 ---
 Im Make-up-Studio kannst du zum Beispiel Lidschatten, Eyeliner, Wimpern, Rouge, Lippenstift, Augenbrauen und Linsenfarben ausprobieren. Du trägst sie Schritt für Schritt auf. Blushlab wird für iOS und Android entwickelt.
 

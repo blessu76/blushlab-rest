@@ -6,6 +6,7 @@ lang: tr
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-12-03T12:15+09:00
 ---
 Makyaj stüdyosunda far, eyeliner, kirpik, allık, ruj, kaş ve lens rengi gibi seçenekleri deneyebilirsin. Bunları adım adım uygulayabilirsin. Blushlab, iOS ve Android için geliştiriliyor.
 

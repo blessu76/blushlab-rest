@@ -5,6 +5,7 @@ slug: seven-makeup-tools
 lang: ko
 category: devlog
 keywords: Blushlab
+published: 2026-12-03T12:15+09:00
 ---
 메이크업 스튜디오에서는 섀도, 라이너, 속눈썹, 블러셔, 립, 눈썹, 렌즈 색 등을 써 볼 수 있어요. 단계별로 하나씩 얹습니다. 블러쉬랩은 iOS와 Android용으로 개발 중입니다.
 

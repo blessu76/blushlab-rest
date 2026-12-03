@@ -6,6 +6,7 @@ lang: es
 category: devlog
 translation_of: en
 keywords: Blushlab
+published: 2026-12-03T12:15+09:00
 ---
 En el Estudio de maquillaje puedes probar herramientas como la sombra de ojos, el delineador, las pestañas, el rubor, el labial, las cejas y los colores de lentes. Las aplicas paso a paso. Blushlab está en desarrollo para iOS y Android.
 

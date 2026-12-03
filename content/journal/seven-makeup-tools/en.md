@@ -5,6 +5,7 @@ slug: seven-makeup-tools
 lang: en
 category: devlog
 keywords: Blushlab
+published: 2026-12-03T12:15+09:00
 ---
 In Makeup Studio, try tools such as eyeshadow, eyeliner, lashes, blush, lip color, brows and lens colors. You apply them step by step. Blushlab is in development for iOS and Android.
 
