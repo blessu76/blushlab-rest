@@ -54,7 +54,11 @@ TERMS_EFFECTIVE = "2026-11-19"  # terms are unchanged by GA4 -> keep their own d
 GA_MEASUREMENT_ID = "G-XG4BH800J0"
 GA_SNIPPET = (
     "<script>(function(){var GA_ID='%s';"
-    "var L=location.hostname;if(L==='localhost'||L==='127.0.0.1'||L==='[::1]')return;"  # local preview never sends hits
+    "var L=location.hostname.toLowerCase();"
+    "if(location.protocol==='file:'||L==='localhost'||L==='0.0.0.0'||L==='[::1]'||"
+    "/^127(?:\\.\\d{1,3}){3}$/.test(L)||/^10(?:\\.\\d{1,3}){3}$/.test(L)||"
+    "/^192\\.168(?:\\.\\d{1,3}){2}$/.test(L)||/^172\\.(?:1[6-9]|2\\d|3[01])(?:\\.\\d{1,3}){2}$/.test(L)||"
+    "L.endsWith('.local'))return;"  # local preview never sends hits
     "var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);"
     "window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};"
     "window.gtag('js',new Date());window.gtag('config',GA_ID);"

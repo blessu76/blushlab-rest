@@ -1,6 +1,8 @@
 """GA4: one snippet per generated page, and the privacy / support / llms.txt text that must match it."""
+import json
 import re
 import shutil
+import subprocess
 import unittest
 
 from helpers import build, bs, make_site
@@ -58,13 +60,36 @@ class Ga4(unittest.TestCase):
                 self.assertIn("updated: " + bs.EFFECTIVE, src)
 
     def test_snippet_skips_local_preview_hosts(self):
-        # the guard must come before the gtag script is added, so localhost / 127.0.0.1 never send a hit
+        # All generated pages use the common guard before loading gtag.
         for rel, text in self.pages.items():
             with self.subTest(rel):
                 guard = text.index("location.hostname")
                 self.assertLess(guard, text.index("googletagmanager.com/gtag/js"))
-                self.assertIn("'127.0.0.1'", text[guard:guard + 120])
-                self.assertIn("'localhost'", text[guard:guard + 120])
+
+    def test_snippet_blocks_local_preview_but_keeps_production(self):
+        text = self.page("en", "")
+        snippet = re.search(r"<script>\(function\(\).*?googletagmanager\.com/gtag/js.*?</script>", text)
+        self.assertIsNotNone(snippet)
+        runner = r'''const vm=require('node:vm');
+const snippet=process.argv[1];
+const cases=[
+  ['http:','localhost',false],['http:','127.0.0.1',false],['http:','127.42.7.9',false],
+  ['http:','10.0.0.4',false],['http:','192.168.0.5',false],['http:','172.16.0.1',false],
+  ['http:','172.31.255.2',false],['http:','172.32.0.1',true],['http:','foo.local',false],
+  ['http:','0.0.0.0',false],['file:','',false],['https:','blushlab.ipe.rest',true],
+  ['https:','www.blushlab.ipe.rest',true]
+];
+const results=cases.map(([protocol,hostname,expected])=>{
+  const appended=[]; const listeners=[];
+  const document={head:{appendChild:s=>appended.push(s.src)},createElement:()=>({}),addEventListener:(...a)=>listeners.push(a)};
+  const context={location:{protocol,hostname},document,window:{},Date};
+  vm.runInNewContext(snippet,context);
+  return {protocol,hostname,expected,loaded:appended.length===1,configured:!!context.window.dataLayer};
+});
+for(const r of results){if(r.loaded!==r.expected||r.configured!==r.expected)throw Error(JSON.stringify(r));}
+console.log(JSON.stringify(results));'''
+        result = subprocess.run(["node", "-e", runner, snippet.group(0)[8:-9]], check=True, capture_output=True, text=True)
+        self.assertEqual(len(json.loads(result.stdout)), 13)
 
     def test_terms_keep_their_own_effective_date(self):
         for lang in LANGS:
