@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-07T13:15+09:00
 ---
 Khuôn mặt tôi là chế độ trong Blushlab nơi các công cụ tác động lên ảnh của chính bạn thay vì một nhân vật. Bạn đưa vào một tấm ảnh khuôn mặt mình, và các công cụ trang điểm được vẽ đè lên đó. Blushlab đang được phát triển cho iOS và Android, và ở bản dựng hiện tại ảnh chỉ được xử lý trên thiết bị của bạn.
 

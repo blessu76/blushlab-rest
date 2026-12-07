@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-07T13:15+09:00
 ---
 「自分の顔」は、Blushlabでキャラクターではなく自分の写真に道具を使うモードです。自分の顔の写真を取り込むと、その上にメイク道具が重ねられます。BlushlabはiOSとAndroid向けに開発中で、現在のビルドでは写真は端末内でのみ処理されます。
 

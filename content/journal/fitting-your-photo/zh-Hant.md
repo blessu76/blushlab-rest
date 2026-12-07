@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-07T13:15+09:00
 ---
 「我的臉」是 Blushlab 裡讓工具作用在你自己的照片、而不是角色上的模式。你帶入一張自己臉部的照片，化妝工具就會疊在上面。Blushlab 正在為 iOS 和 Android 開發，在目前的版本中照片只在你的裝置上處理。
 

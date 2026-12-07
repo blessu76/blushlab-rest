@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-07T13:15+09:00
 ---
 Yüzüm, Blushlab'de araçların bir karakter yerine kendi fotoğrafın üzerinde çalıştığı moddur. Yüzünün bir fotoğrafını getirirsin ve makyaj araçları onun üzerine çizilir. Blushlab, iOS ve Android için geliştiriliyor ve güncel sürümde fotoğraf yalnızca cihazında işlenir.
 

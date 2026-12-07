@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-07T13:15+09:00
 ---
 Mi rostro es el modo de Blushlab en el que las herramientas actúan sobre tu propia foto en lugar de un personaje. Traes una foto de tu cara y las herramientas de maquillaje se dibujan encima. Blushlab está en desarrollo para iOS y Android, y en la versión actual la foto se procesa solo en tu dispositivo.
 

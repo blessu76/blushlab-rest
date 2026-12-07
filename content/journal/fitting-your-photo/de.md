@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-07T13:15+09:00
 ---
 „Mein Gesicht“ ist der Modus in Blushlab, in dem die Werkzeuge auf deinem eigenen Foto statt auf einer Figur arbeiten. Du bringst ein Foto deines Gesichts mit, und die Make-up-Werkzeuge werden darüber gezeichnet. Blushlab wird für iOS und Android entwickelt, und in der aktuellen Version wird das Foto nur auf deinem Gerät verarbeitet.
 

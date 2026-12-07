@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-07T13:15+09:00
 ---
 Mon visage est le mode de Blushlab où les outils agissent sur votre propre photo plutôt que sur un personnage. Vous apportez une photo de votre visage, et les outils de maquillage se dessinent par-dessus. Blushlab est en développement pour iOS et Android, et dans la version actuelle la photo est traitée uniquement sur votre appareil.
 

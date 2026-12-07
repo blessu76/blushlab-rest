@@ -6,6 +6,7 @@ lang: ko
 category: devlog
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-07T13:15+09:00
 ---
 내 얼굴 모드는 블러쉬랩에서 캐릭터 대신 내 사진 위에 도구를 쓰는 모드입니다. 내 얼굴 사진을 가져오면 그 위에 메이크업 도구를 얹습니다. 블러쉬랩은 iOS와 Android용으로 개발 중이며, 현재 빌드에서 사진은 기기 안에서만 처리됩니다.
 

@@ -6,6 +6,7 @@ lang: en
 category: devlog
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-07T13:15+09:00
 ---
 My Face is the mode in Blushlab where the tools work on your own photo instead of a character. You bring in a photo of your face, and the makeup tools are drawn over it. Blushlab is in development for iOS and Android, and in the current build the photo is handled only on your device.
 
