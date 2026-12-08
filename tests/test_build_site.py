@@ -189,6 +189,34 @@ class Rules(unittest.TestCase):
         self.assertTrue(any("missing updated" in e for e in self.errs()))
 
 
+class MarkdownLinks(unittest.TestCase):
+    def test_link_destinations_preserve_supported_references(self):
+        for destination in ("/privacy/", "help/", "../support/", "#faq", "?tab=next", "mailto:site@example.test",
+                            "HTTP://example.test/", "https://example.test/?a=1&b=2"):
+            with self.subTest(destination=destination):
+                self.assertIn('href="%s"' % bs.esc(destination), bs.inline("[Help](%s)" % destination))
+
+    def test_link_destinations_render_only_the_label_when_unsupported(self):
+        for destination in ("unsupported:example", "//example.test/", "https://[invalid", "https:///missing-host",
+                            "https://example.test:not-a-port/", "mailto://example.test/", "/example\\test"):
+            with self.subTest(destination=destination):
+                self.assertEqual(bs.inline("[Help](%s)" % destination), "Help")
+
+    def test_source_checks_report_unsupported_links_in_each_markdown_location(self):
+        root = make_site(queue=("reviewed-post",))
+        self.addCleanup(shutil.rmtree, root, True)
+        paths = ("pages/en/about.md", "journal/alpha-post/en.md", "queue/01-reviewed-post/en.md")
+        f = root / "content" / paths[0]
+        f.write_text(f.read_text(encoding="utf-8") + "\n`[Help](unsupported:example)`\n\n```\n[Help](unsupported:example)\n```\n", encoding="utf-8")
+        self.assertEqual(bs.make_ctx(root, NOW)[1], [])
+        for path in paths:
+            f = root / "content" / path
+            f.write_text(f.read_text(encoding="utf-8") + "\n[Help](unsupported:example)\n", encoding="utf-8")
+        errors = [error for error in bs.make_ctx(root, NOW)[1] if "unsupported Markdown link destination" in error]
+        for path in paths:
+            self.assertTrue(any(path in error for error in errors), path)
+
+
 class Repo(unittest.TestCase):
     def test_cname_and_indexnow_key(self):
         self.assertEqual((REPO / "CNAME").read_text().strip(), "blushlab.ipe.rest")

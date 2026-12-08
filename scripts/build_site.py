@@ -32,6 +32,7 @@ import shutil
 import struct
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from frontmatter import parse_front
 
@@ -193,30 +194,64 @@ def img_size(root, src):
     return None
 
 
-def inline(s):
+def link_scheme(destination):
+    """Return the allowed URL scheme (empty for relative links), or None."""
+    if not destination or destination.startswith("//") or "\\" in destination:
+        return None
+    if any(ch.isspace() or ord(ch) < 32 or ord(ch) == 127 for ch in destination):
+        return None
+    try:
+        parts = urlsplit(destination)
+        if parts.scheme in ("http", "https"):
+            # Reading the port validates it, even though rendering uses the original destination.
+            host, _ = parts.hostname, parts.port
+            return parts.scheme if host else None
+    except ValueError:
+        return None
+    if parts.scheme == "mailto":
+        return parts.scheme if not parts.netloc and parts.path and not parts.path.startswith("/") else None
+    if not parts.scheme and not parts.netloc and ":" not in parts.path.split("/", 1)[0]:
+        return ""
+    return None
+
+
+def inline(s, on_invalid_link=None):
     codes = []
 
     def stash(m):
         codes.append("<code>%s</code>" % esc(m.group(1)))
         return "\x00%d\x00" % (len(codes) - 1)
 
+    def link(m):
+        label, href = m.groups()
+        # Validate the original URL that the HTML parser will see after decoding the attribute.
+        scheme = link_scheme(html.unescape(href))
+        if scheme is None:
+            if on_invalid_link is not None:
+                on_invalid_link()
+            return label
+        rel = ' rel="noopener"' if scheme in ("http", "https") else ""
+        return '<a href="%s"%s>%s</a>' % (href, rel, label)
+
     s = re.sub(r"`([^`]+)`", stash, s)
     s = esc(s)
-    s = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)",
-               lambda m: '<a href="%s"%s>%s</a>' % (m.group(2), ' rel="noopener"' if m.group(2).startswith("http") else "", m.group(1)), s)
+    s = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, s)
     s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<![*\w])\*([^*\n]+)\*(?![*\w])", r"<em>\1</em>", s)
     return re.sub(r"\x00(\d+)\x00", lambda m: codes[int(m.group(1))], s)
 
 
-def markdown(text, root, heading_offset=0):
+def markdown(text, root, heading_offset=0, *, on_invalid_link=None):
     lines = text.split("\n")
     out, i, n = [], 0, len(lines)
     para = []
 
+    def render_inline(s):
+        return inline(s, on_invalid_link)
+
     def flush():
         if para:
-            out.append("<p>%s</p>" % inline(" ".join(x.strip() for x in para)))
+            out.append("<p>%s</p>" % render_inline(" ".join(x.strip() for x in para)))
             para.clear()
 
     while i < n:
@@ -234,44 +269,55 @@ def markdown(text, root, heading_offset=0):
         m = re.match(r"^(#{2,4})\s+(.*)$", s)
         if m:
             flush(); lvl = len(m.group(1)) + heading_offset
-            out.append("<h%d>%s</h%d>" % (lvl, inline(m.group(2)), lvl)); i += 1; continue
+            out.append("<h%d>%s</h%d>" % (lvl, render_inline(m.group(2)), lvl)); i += 1; continue
         if re.match(r"^-{3,}$", s):
             flush(); out.append("<hr>"); i += 1; continue
         m = re.match(r"^!\[([^\]]*)\]\(([^)\s]+)\)$", s)
         if m:
             flush(); alt, src = m.group(1), m.group(2)
-            size = img_size(root, src)
+            size = img_size(root, src) if root is not None else None
             dims = ' width="%d" height="%d"' % size if size else ""
             cap = ""
             if i + 1 < n and re.match(r"^\*[^*].*\*$", lines[i + 1].strip()):
-                cap = "<figcaption>%s</figcaption>" % inline(lines[i + 1].strip()[1:-1]); i += 1
+                cap = "<figcaption>%s</figcaption>" % render_inline(lines[i + 1].strip()[1:-1]); i += 1
             out.append('<figure><img src="%s" alt="%s"%s loading="lazy" decoding="async">%s</figure>' % (esc(src), esc(alt), dims, cap))
             i += 1; continue
         if s.startswith(">"):
             flush(); buf = []
             while i < n and lines[i].strip().startswith(">"):
                 buf.append(lines[i].strip()[1:].strip()); i += 1
-            out.append("<blockquote>%s</blockquote>" % markdown("\n".join(buf), root))
+            out.append("<blockquote>%s</blockquote>" % markdown("\n".join(buf), root, on_invalid_link=on_invalid_link))
             continue
         if re.match(r"^[-*]\s+", s) or re.match(r"^\d+\.\s+", s):
             flush(); ordered = bool(re.match(r"^\d+\.", s)); items = []
             while i < n and re.match(r"^(?:[-*]|\d+\.)\s+", lines[i].strip()):
                 items.append(re.sub(r"^(?:[-*]|\d+\.)\s+", "", lines[i].strip())); i += 1
             tag = "ol" if ordered else "ul"
-            out.append("<%s>%s</%s>" % (tag, "".join("<li>%s</li>" % inline(x) for x in items), tag))
+            out.append("<%s>%s</%s>" % (tag, "".join("<li>%s</li>" % render_inline(x) for x in items), tag))
             continue
         if s.startswith("|") and i + 1 < n and re.match(r"^\|?\s*:?-{2,}", lines[i + 1].strip()):
             flush(); rows = []
             while i < n and lines[i].strip().startswith("|"):
                 rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")]); i += 1
             head, body = rows[0], rows[2:]
-            t = "<thead><tr>%s</tr></thead>" % "".join("<th>%s</th>" % inline(c) for c in head)
-            t += "<tbody>%s</tbody>" % "".join("<tr>%s</tr>" % "".join("<td>%s</td>" % inline(c) for c in r) for r in body)
+            t = "<thead><tr>%s</tr></thead>" % "".join("<th>%s</th>" % render_inline(c) for c in head)
+            t += "<tbody>%s</tbody>" % "".join("<tr>%s</tr>" % "".join("<td>%s</td>" % render_inline(c) for c in r) for r in body)
             out.append('<div class="table-wrap"><table>%s</table></div>' % t)
             continue
         para.append(ln); i += 1
     flush()
     return "\n".join(out)
+
+
+def link_problems(where, body):
+    problems = []
+
+    def invalid_link():
+        problems.append("%s: unsupported Markdown link destination" % where)
+
+    # Use the same Markdown paths as rendering, without reading image files.
+    markdown(body, None, on_invalid_link=invalid_link)
+    return problems
 
 
 # ---------------------------------------------------------------- loading
@@ -315,6 +361,7 @@ def load_pages(root):
             if meta.get("updated") and not DATE_RE.match(meta["updated"]):
                 errs.append("%s/%s: updated must look like 2026-10-31" % (lang, f.name))
             errs += text_problems("%s/%s" % (lang, slug), meta.get("title", "") + meta.get("description", "") + body)
+            errs += link_problems("pages/%s/%s" % (lang, f.name), body)
             if lang not in MAIN_LANGS and meta.get("translation_of") not in MAIN_LANGS:
                 errs.append("pages/%s/%s.md: translation_of: ko|en required" % (lang, slug))
             pages[(lang, slug)] = (meta, body)
@@ -398,6 +445,7 @@ def load_posts(root, now=None, include_dir="journal"):
             if not body.strip():
                 errs.append("%s: empty body" % tag)
             errs += text_problems(tag, meta["title"] + meta["description"] + body)
+            errs += link_problems("%s/%s" % (include_dir, tag), body)
             post["langs"][lang] = {"title": meta["title"], "description": meta["description"], "body": body,
                                    "translation_of": meta.get("translation_of"), "keywords": meta.get("keywords", "")}
         if not post["langs"]:
@@ -443,6 +491,7 @@ def queue_errors(root):
             if f.stem not in MAIN_LANGS and meta.get("translation_of") not in MAIN_LANGS:
                 errs.append("%s: translation_of: ko|en required" % tag)
             errs += text_problems(tag, meta.get("title", "") + meta.get("description", "") + body)
+            errs += link_problems(tag, body)
             e = faq_error(tag, body)
             if e:
                 errs.append(e)
