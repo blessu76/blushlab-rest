@@ -19,6 +19,7 @@ import slot_gate as sg  # noqa: E402
 
 D = dt.date
 QUEUE_SLUGS = ("fixture-first", "fixture-second", "fixture-third")
+REVIEW = "copy_review: iris 2026-11-19\n"
 
 # every test records macOS notices here instead of calling osascript
 NOTES = []
@@ -31,7 +32,7 @@ def populate_queue(root, count):
         entry.mkdir(parents=True)
         for lang in sg.LANGS:
             (entry / (lang + ".md")).write_text(
-                post_text(slug, lang, slug, extra="copy_review: iris\n"), encoding="utf-8")
+                post_text(slug, lang, slug, extra=REVIEW), encoding="utf-8")
 
 
 def fake_repo(n_queue=3):
@@ -169,6 +170,47 @@ class OnePostADayTest(unittest.TestCase):
         self.assertEqual(list((repo / "content" / "journal").iterdir()), [])
         self.assertEqual(len(sg.queue_items(repo)), 2)
         self.assertFalse(sg.load_state(base / "slot.json")["published"])
+
+    def test_unreviewed_head_waits_without_using_the_slot(self):
+        repo, base = fake_repo(3), Path(tempfile.mkdtemp())
+        head, slug = sg.queue_head(repo)
+        path = head / "tr.md"
+        approved = path.read_text(encoding="utf-8")
+        path.write_text(approved.replace(REVIEW, ""), encoding="utf-8")
+        g, _ = self.gate(repo, base, 18, 44)
+        sg.save_state(base / "slot.json", {"date": "2026-11-20", "time": "12:00", "published": False})
+        self.assertEqual([s for _, s in sg.ready_items(repo)], list(QUEUE_SLUGS[1:]))
+        action, detail = g.tick()
+        self.assertEqual(action, "failed")
+        self.assertIn("review", detail)
+        self.assertIn("tr", detail)
+        self.assertIn("2 posts", (base / "STOCK_ALERT").read_text(encoding="utf-8"))
+        self.assertFalse(sg.load_state(base / "slot.json")["published"])
+        self.assertEqual(list((repo / "content" / "journal").iterdir()), [])
+        self.assertFalse((base / "FAILED").exists())
+        path.write_text(approved, encoding="utf-8")
+        self.assertEqual(g.tick(), ("published-now", slug))
+        self.assertEqual(g.tick()[0], "published")
+
+    def test_invalid_review_markers_are_rejected_by_publish_dry_run(self):
+        repo = fake_repo(1)
+        head, _ = sg.queue_head(repo)
+        path = head / "tr.md"
+        approved = path.read_text(encoding="utf-8")
+        cases = {
+            "undated": approved.replace(REVIEW, "copy_review: iris\n"),
+            "invalid date": approved.replace(REVIEW, "copy_review: iris 2026-02-29\n"),
+            "body only": approved.replace(REVIEW, "") + REVIEW,
+            "duplicate": approved.replace(REVIEW, REVIEW * 2),
+        }
+        for case, text in cases.items():
+            with self.subTest(case=case):
+                path.write_text(text, encoding="utf-8")
+                self.assertEqual(sg.ready_items(repo), [])
+                with self.assertRaises(sg.IncompleteHead):
+                    sg.publish_one(repo, D(2026, 11, 20), "13:15", dry_run=True)
+        self.assertTrue(path.is_file())
+        self.assertEqual(list((repo / "content" / "journal").iterdir()), [])
 
     def test_stamp_refuses_double_publish(self):
         with self.assertRaises(ValueError):
@@ -459,6 +501,80 @@ class GitPublishTest(unittest.TestCase):
         self.assertEqual((status, slug), ("published", second[1]))
         self.assertTrue((self.work / "content" / "journal" / second[1]).is_dir())
         self.assertFalse((self.work / "content" / "journal" / first[1]).exists())
+
+    def test_review_changes_on_origin_are_applied_before_publish(self):
+        head, slug = sg.queue_head(self.work)
+        other = self.tmp / "other-review"
+        _git(self.tmp, "clone", "-q", str(self.origin), str(other))
+        _git(other, "config", "user.name", "test")
+        _git(other, "config", "user.email", "test@example.invalid")
+        path = other / head.relative_to(self.work) / "tr.md"
+        approved = path.read_text(encoding="utf-8")
+        path.write_text(approved.replace(REVIEW, ""), encoding="utf-8")
+        _git(other, "commit", "-qa", "-m", "remove review")
+        _git(other, "push", "-q", "origin", "main")
+        with mock.patch.object(sg, "restore") as restore:
+            with self.assertRaisesRegex(sg.IncompleteHead, "review for tr"):
+                sg.publish_one(self.work, D(2026, 11, 20), "13:15", allow_reset=True)
+            restore.assert_not_called()
+        self.assertFalse((self.work / "content" / "journal" / slug).exists())
+        self.assertEqual(self.status(), "")
+        self.assertEqual(len(sg.ready_items(self.work)), 2)
+
+        path.write_text(approved, encoding="utf-8")
+        _git(other, "commit", "-qa", "-m", "approve review")
+        _git(other, "push", "-q", "origin", "main")
+        self.assertEqual(sg.publish_one(self.work, D(2026, 11, 20), "13:15"), ("published", slug))
+
+    def test_pull_can_empty_the_queue(self):
+        other = self.tmp / "other-empty"
+        _git(self.tmp, "clone", "-q", str(self.origin), str(other))
+        _git(other, "config", "user.name", "test")
+        _git(other, "config", "user.email", "test@example.invalid")
+        _git(other, "rm", "-qr", "content/queue")
+        _git(other, "commit", "-q", "-m", "empty queue")
+        _git(other, "push", "-q", "origin", "main")
+        self.assertEqual(sg.publish_one(self.work, D(2026, 11, 20), "13:15"), ("empty", None))
+        self.assertEqual(self.status(), "")
+
+    def test_pull_can_replenish_an_empty_local_queue(self):
+        _git(self.work, "rm", "-qr", "content/queue")
+        _git(self.work, "commit", "-q", "-m", "empty queue")
+        _git(self.work, "push", "-q", "origin", "main")
+        empty_sha = _git(self.work, "rev-parse", "HEAD")
+
+        other = self.tmp / "other-replenished"
+        _git(self.tmp, "clone", "-q", str(self.origin), str(other))
+        _git(other, "config", "user.name", "test")
+        _git(other, "config", "user.email", "test@example.invalid")
+        populate_queue(other, 1)
+        _git(other, "add", "content/queue")
+        _git(other, "commit", "-q", "-m", "replenish approved queue")
+        _git(other, "push", "-q", "origin", "main")
+
+        day = D(2026, 11, 20)
+        self.assertEqual(sg.publish_one(self.work, day, "13:15", dry_run=True), ("empty", None))
+        self.assertEqual(sg.publish_one(self.work, day, "13:15", pull=False), ("empty", None))
+        self.assertEqual(_git(self.work, "rev-parse", "HEAD"), empty_sha)
+        self.assertEqual(sg.publish_one(self.work, day, "13:15"), ("published", QUEUE_SLUGS[0]))
+        self.assertEqual(sg.publish_one(self.work, day, "13:15"), ("already", QUEUE_SLUGS[0]))
+        self.assertEqual(self.status(), "")
+
+    def test_already_posted_between_fetch_and_pull_is_not_duplicated(self):
+        day = D(2026, 11, 20)
+        pull_rebase = sg.pull_rebase
+
+        def publish_before_pull(*args):
+            self.remote_post(day, "other-today")
+            return pull_rebase(*args)
+
+        with mock.patch.object(sg, "pull_rebase", side_effect=publish_before_pull):
+            self.assertEqual(sg.publish_one(self.work, day, "13:15"), ("already", "other-today"))
+        journal = self.work / "content" / "journal"
+        self.assertTrue((journal / "other-today").is_dir())
+        self.assertFalse((journal / QUEUE_SLUGS[0]).exists())
+        self.assertEqual(len(sg.ready_items(self.work)), 3)
+        self.assertEqual(self.status(), "")
 
     def test_unexpected_exception_is_logged_restored_and_retried(self):
         """item 3: an unexpected error logs its traceback, restores the clone, and is a SoftFail (no FAILED file)."""

@@ -20,9 +20,9 @@ Each tick:
      (at most once per 15 min, origin_check.json). A post dated today there -> published = true. An unreachable origin ->
      no MISSED, slot.json untouched, checked again on a later tick; the 23:45 tick still unable to check -> ORIGIN_UNKNOWN
      notice once a day. Otherwise MISSED notice once.
-  3. otherwise publish the FIRST queue post (content/queue/NN-slug/, all 12 languages). The head is never skipped: an
-     incomplete head is a SoftFail (retry next tick). It is moved to content/journal/<slug>/ with `published:` = today +
-     the slot time, then build_site.py -> scripts/check.sh -> git commit -> git push origin main.
+  3. otherwise publish the FIRST queue post (content/queue/NN-slug/, all 12 languages with dated Iris review). The head
+     is never skipped: an incomplete or unreviewed head is a SoftFail (retry next tick). Move it to content/journal/<slug>/
+     with `published:` = today + the slot time, then build_site.py -> scripts/check.sh -> git commit -> git push origin main.
      On success published = true. A post already dated today in content/journal also sets published = true (one post a day).
   4. empty queue -> log and stop. A queue of 2 or fewer posts logs a warning (STOCK_ALERT file in the base dir).
   5. A publish run refuses to start while this clone has commits that origin/main does not (an earlier push did not go
@@ -57,12 +57,15 @@ import sys
 import traceback
 from pathlib import Path
 
+REPO = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO / "scripts"))
+from frontmatter import parse_front  # noqa: E402
+
 KST = dt.timezone(dt.timedelta(hours=9))
 LANGS = ("en", "ko", "ja", "zh-Hant", "es", "pt-BR", "fr", "de", "id", "th", "vi", "tr")
 SLOTS = ["%02d:%02d" % (h, m) for h in range(12, 19) for m in (0, 15, 30, 45)]  # 12:00 .. 18:45
 MIN_STOCK = 3  # warn when the queue holds fewer than this
 WINDOW_END = dt.time(18, 45)  # last slot; a missed slot is published only up to this clock time (minute precision)
-REPO = Path(__file__).resolve().parent.parent
 HOME = Path.home() / ".ipe"
 DEFAULT_BASE = HOME / "blushlab-publish"
 DEDICATED_REPO = DEFAULT_BASE / "repo"  # the default publishing clone
@@ -81,7 +84,7 @@ class HardFail(Exception):
 
 
 class IncompleteHead(SoftFail):
-    """the queue head lacks a language: retry next tick, notify once a day (HEAD_INCOMPLETE)"""
+    """the queue head lacks a language or its review: retry next tick, notify once a day"""
 
 
 # ---------------------------------------------------------------- pure logic (unit-tested)
@@ -162,16 +165,39 @@ def queue_items(root):
     return out
 
 
+def copy_reviewed(path):
+    try:
+        meta, _ = parse_front(path.read_text(encoding="utf-8"), unique_keys=("copy_review",))
+        marker = re.fullmatch(r"iris ([0-9]{4}-[0-9]{2}-[0-9]{2})", meta.get("copy_review", ""))
+        if not marker:
+            return False
+        dt.date.fromisoformat(marker.group(1))
+    except (OSError, ValueError):
+        return False
+    return True
+
+
+def queue_issue(entry):
+    directory, _, missing = entry
+    if missing:
+        return "missing %s" % ",".join(missing)
+    unreviewed = [lang for lang in LANGS if not copy_reviewed(directory / (lang + ".md"))]
+    if unreviewed:
+        return "missing valid Iris review for %s" % ",".join(unreviewed)
+    return None
+
+
 def ready_items(root):
-    return [(d, s) for d, s, miss in queue_items(root) if not miss]
+    return [entry[:2] for entry in queue_items(root) if queue_issue(entry) is None]
 
 
 def queue_head(root):
     """(dir, slug) of the first queue entry. The order is never skipped: an incomplete head is a SoftFail. Queue must not be empty."""
-    d, slug, miss = queue_items(root)[0]
-    if miss:
-        raise IncompleteHead("queue head %s is incomplete (missing %s) — waiting, order kept" % (d.name, ",".join(miss)))
-    return d, slug
+    entry = queue_items(root)[0]
+    issue = queue_issue(entry)
+    if issue:
+        raise IncompleteHead("queue head %s is incomplete (%s) — waiting, order kept" % (entry[0].name, issue))
+    return entry[:2]
 
 
 def stamp_published(text, iso):
@@ -337,16 +363,21 @@ def publish_one(repo, day, hm, remote="origin", branch="main", dry_run=False, pu
         already = post_dated(repo, day)
     if already:
         return "already", already
-    if not queue_items(repo):
-        return "empty", None
-    _, slug = queue_head(repo)  # SoftFail when the head is incomplete
     iso = published_iso(day, hm)
     if dry_run:
+        if not queue_items(repo):
+            return "empty", None
+        _, slug = queue_head(repo)
         return "published", "%s (dry-run, would stamp %s)" % (slug, iso)
     try:
         if pull:
             pull_rebase(repo, remote, branch)
-        src, slug = queue_head(repo)  # re-checked after the pull: the queue may have moved
+            already = post_dated(repo, day)  # another publisher may have pushed after the earlier fetch
+            if already:
+                return "already", already
+        if not queue_items(repo):
+            return "empty", None
+        src, slug = queue_head(repo)  # the queue or review can change on origin
         dest = repo / "content" / "journal" / slug
         dest.mkdir(parents=True)
         for l in LANGS:
@@ -354,6 +385,8 @@ def publish_one(repo, day, hm, remote="origin", branch="main", dry_run=False, pu
         shutil.rmtree(str(src))
         run([sys.executable, "scripts/build_site.py"], repo, "build_site.py")
         run(["bash", "scripts/check.sh"], repo, "check.sh")
+    except IncompleteHead:
+        raise  # no journal files have changed; a later pull can bring in the review
     except Exception as e:
         log("publish failed before commit: %s: %s" % (type(e).__name__, e))  # the original error is logged before any restore
         if allow_reset:
@@ -584,11 +617,12 @@ def status(gate, state_path):
     print("next publish: %s KST (%s)" % (when.strftime("%Y-%m-%d %H:%M"), which))
     if st and st.get("date") == now.date().isoformat():
         print("decision now: %s" % (decide(now, st),))
-    q = queue_items(gate.repo)
-    print("queue: %d post(s) ready" % len(ready_items(gate.repo)))
-    for d, slug, miss in q:
-        print("  %s%s" % (d.name, "  [INCOMPLETE: missing %s]" % ",".join(miss) if miss else ""))
-    w = stock_warning(len(ready_items(gate.repo)))
+    queue = [(entry[0], queue_issue(entry)) for entry in queue_items(gate.repo)]
+    count = sum(issue is None for _, issue in queue)
+    print("queue: %d post(s) ready" % count)
+    for directory, issue in queue:
+        print("  %s%s" % (directory.name, "  [INCOMPLETE: %s]" % issue if issue else ""))
+    w = stock_warning(count)
     if w:
         print(w)
     return 0

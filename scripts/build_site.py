@@ -33,6 +33,8 @@ import struct
 import sys
 from pathlib import Path
 
+from frontmatter import parse_front
+
 # Add vendor to path for ipe_web_kit import
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "vendor"))
 from ipe_web_kit import languages, langswitch, redirects
@@ -163,24 +165,6 @@ def pages_count(n):
 
 
 # ---------------------------------------------------------------- front matter + markdown
-def parse_front(text):
-    m = re.match(r"^---\n(.*?)\n---[ \t]*\n?(.*)$", text, re.S)
-    if not m:
-        raise ValueError("no front matter")
-    meta = {}
-    for line in m.group(1).splitlines():
-        if not line.strip() or line.lstrip().startswith("#"):
-            continue
-        k, sep, v = line.partition(":")
-        if not sep:
-            raise ValueError("bad front matter line: %r" % line)
-        v = v.strip()
-        if len(v) >= 2 and v[0] == v[-1] and v[0] in "\"'":
-            v = v[1:-1]
-        meta[k.strip()] = v
-    return meta, m.group(2).strip("\n")
-
-
 def img_size(root, src):
     """(w, h) of a local PNG / JPEG / SVG, or None."""
     if not src.startswith("/"):
