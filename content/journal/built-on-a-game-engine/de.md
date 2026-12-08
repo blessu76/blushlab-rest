@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-08T17:45+09:00
 ---
 Blushlab wird für iOS und Android entwickelt. In der App zeichnet die Spiel-Engine Flame die Figur und das Make-up auf der Arbeitsfläche des Make-up-Studios.
 

@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-08T17:45+09:00
 ---
 Blushlab 正在為 iOS 和 Android 開發。應用程式的美妝工作室使用遊戲引擎 Flame，在畫布上繪製角色與妝容。
 

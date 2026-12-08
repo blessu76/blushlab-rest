@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-08T17:45+09:00
 ---
 Blushlab đang được phát triển cho iOS và Android. Khung Studio trang điểm trong ứng dụng dùng công cụ phát triển trò chơi Flame để vẽ nhân vật và lớp trang điểm.
 

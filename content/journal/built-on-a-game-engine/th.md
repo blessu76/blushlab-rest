@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-08T17:45+09:00
 ---
 Blushlab อยู่ระหว่างการพัฒนาสำหรับ iOS และ Android หน้าจอสตูดิโอแต่งหน้าในแอปใช้เอนจินเกม Flame ในการวาดตัวละครและเมกอัป
 

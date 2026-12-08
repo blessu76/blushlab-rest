@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-08T17:45+09:00
 ---
 Blushlab, iOS ve Android için geliştiriliyor. Uygulamadaki Makyaj Stüdyosu tuvalinde karakteri ve makyajı çizmek için Flame oyun motoru kullanılıyor.
 

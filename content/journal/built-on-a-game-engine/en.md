@@ -6,6 +6,7 @@ lang: en
 category: devlog
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-08T17:45+09:00
 ---
 Blushlab is in development for iOS and Android. The Makeup Studio canvas in the app uses Flame, a game engine, to draw the character and its makeup.
 

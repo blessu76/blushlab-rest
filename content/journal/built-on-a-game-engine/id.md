@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-08T17:45+09:00
 ---
 Blushlab sedang dikembangkan untuk iOS dan Android. Kanvas Studio Rias di aplikasi memakai mesin gim Flame untuk menggambar karakter dan riasannya.
 

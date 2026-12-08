@@ -6,6 +6,7 @@ lang: ko
 category: devlog
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-08T17:45+09:00
 ---
 블러쉬랩은 iOS와 Android용으로 개발 중입니다. 앱에서는 게임 엔진 Flame으로 메이크업 스튜디오 캔버스에 캐릭터와 화장을 그립니다.
 

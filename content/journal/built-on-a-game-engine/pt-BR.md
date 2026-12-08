@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-08T17:45+09:00
 ---
 O Blushlab está em desenvolvimento para iOS e Android. No aplicativo, a tela do Estúdio de Maquiagem usa o motor de jogos Flame para desenhar o personagem e a maquiagem.
 
