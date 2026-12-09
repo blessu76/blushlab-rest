@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-09T13:15+09:00
 ---
 BlushlabはiOSとAndroid向けに開発中です。iOSのビルドは内部TestFlightにあり、Androidは内部テスト用のAPKを作成しました。
 

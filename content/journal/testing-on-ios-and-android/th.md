@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-09T13:15+09:00
 ---
 Blushlab อยู่ระหว่างการพัฒนาสำหรับ iOS และ Android บิลด์ iOS อยู่บน TestFlight ภายใน ส่วน Android ได้สร้าง APK สำหรับทดสอบภายใน
 

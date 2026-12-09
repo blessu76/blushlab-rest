@@ -27,6 +27,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (English)
 
+- [Testing on iOS and Android](https://blushlab.ipe.rest/journal/testing-on-ios-and-android/) — 2026-12-09 — The internal iOS TestFlight build and the APK prepared for Android testing.
 - [Flame in Makeup Studio](https://blushlab.ipe.rest/journal/built-on-a-game-engine/) — 2026-12-08 — How Flame draws the Makeup Studio canvas in the Blushlab app.
 - [Fitting a photo into My Face](https://blushlab.ipe.rest/journal/fitting-your-photo/) — 2026-12-07 — How My Face works with your own photo, on your device.
 - [A look at the Makeup Studio tools](https://blushlab.ipe.rest/journal/seven-makeup-tools/) — 2026-12-03 — The tools in Makeup Studio, from shadow to lenses.
@@ -37,6 +38,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (한국어)
 
+- [iOS와 Android에서 테스트하기](https://blushlab.ipe.rest/ko/journal/testing-on-ios-and-android/) — 2026-12-09 — iOS 내부 TestFlight와 Android 내부 테스트용 APK를 준비한 이야기입니다.
 - [메이크업 스튜디오를 그리는 Flame](https://blushlab.ipe.rest/ko/journal/built-on-a-game-engine/) — 2026-12-08 — Flame이 블러쉬랩 앱의 메이크업 스튜디오 화면을 그리는 방식입니다.
 - [내 사진을 내 얼굴 모드에 맞추기](https://blushlab.ipe.rest/ko/journal/fitting-your-photo/) — 2026-12-07 — 내 얼굴 모드가 내 사진을 기기 안에서 다루는 방식입니다.
 - [메이크업 스튜디오 도구 살펴보기](https://blushlab.ipe.rest/ko/journal/seven-makeup-tools/) — 2026-12-03 — 섀도부터 렌즈까지, 메이크업 스튜디오의 도구들입니다.

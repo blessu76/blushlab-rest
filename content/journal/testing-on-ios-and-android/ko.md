@@ -6,6 +6,7 @@ lang: ko
 category: devlog
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-09T13:15+09:00
 ---
 블러쉬랩은 iOS와 Android용으로 개발 중입니다. iOS 빌드는 내부 TestFlight에 올라갔고, Android는 내부 테스트용 APK를 빌드했습니다.
 

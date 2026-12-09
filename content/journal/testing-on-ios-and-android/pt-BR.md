@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-09T13:15+09:00
 ---
 O Blushlab está em desenvolvimento para iOS e Android. A versão de iOS está no TestFlight interno. Para Android, geramos um APK para testes internos.
 
