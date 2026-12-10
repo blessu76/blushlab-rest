@@ -6,6 +6,7 @@ lang: en
 category: devlog
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-10T16:30+09:00
 ---
 This site introduces Blushlab, a game in development for iOS and Android. We share notes on how we’re making it in the journal.
 

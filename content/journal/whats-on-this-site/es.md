@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-10T16:30+09:00
 ---
 Este sitio es un único lugar pequeño para Blushlab mientras el juego está en desarrollo. Se compone de unas pocas páginas, y el diario es donde van notas como esta. Blushlab está en desarrollo para iOS y Android.
 

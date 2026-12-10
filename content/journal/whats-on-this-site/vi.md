@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-10T16:30+09:00
 ---
 Trang web này là một nơi nhỏ duy nhất cho Blushlab trong khi game đang được phát triển. Nó gồm vài trang, và nhật ký là nơi những ghi chú như thế này được đăng. Blushlab đang được phát triển cho iOS và Android.
 

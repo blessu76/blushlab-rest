@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-10T16:30+09:00
 ---
 Situs ini adalah satu tempat kecil untuk Blushlab selama game masih dikembangkan. Ia terdiri dari beberapa halaman, dan jurnal adalah tempat catatan seperti ini dimuat. Blushlab sedang dikembangkan untuk iOS dan Android.
 

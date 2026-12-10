@@ -6,6 +6,7 @@ lang: ko
 category: devlog
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-10T16:30+09:00
 ---
 이 사이트는 iOS와 Android용으로 개발 중인 블러쉬랩을 소개합니다. 게임을 만드는 과정은 저널에 한 편씩 남깁니다.
 

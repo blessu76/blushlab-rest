@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-10T16:30+09:00
 ---
 Bu site, oyun geliştirme aşamasındayken Blushlab için tek bir küçük yer. Birkaç sayfadan oluşuyor ve bunun gibi notlar günlüğe giriyor. Blushlab, iOS ve Android için geliştiriliyor.
 

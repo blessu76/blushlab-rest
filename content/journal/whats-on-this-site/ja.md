@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-10T16:30+09:00
 ---
 このサイトでは、iOSとAndroid向けに開発中のBlushlabを紹介します。ジャーナルには制作の記録を載せています。
 

@@ -7,6 +7,7 @@ category: devlog
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-10T16:30+09:00
 ---
 這個網站介紹正在為 iOS 和 Android 開發的 Blushlab。日誌記錄遊戲的製作過程。
 
