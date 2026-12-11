@@ -7,6 +7,7 @@ category: design
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-11T15:00+09:00
 ---
 Im iOS-Build von Blushlab kannst du den Accessoires einer Figur unterschiedliche Farben geben. Öffne **Accessoires** im Make-up-Studio, tippe auf den Namen eines Stücks und wähle eine Farbe aus der Palette.
 

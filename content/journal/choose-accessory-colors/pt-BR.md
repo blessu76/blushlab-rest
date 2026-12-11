@@ -7,6 +7,7 @@ category: design
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-11T15:00+09:00
 ---
 Na versão de Blushlab para iOS, você pode dar uma cor diferente a cada acessório do personagem. Abra **Acessórios** no estúdio de maquiagem, toque no nome da peça e escolha uma cor na paleta.
 

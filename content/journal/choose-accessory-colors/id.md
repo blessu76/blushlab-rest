@@ -7,6 +7,7 @@ category: design
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-11T15:00+09:00
 ---
 Di versi iOS Blushlab, kamu bisa memberi warna berbeda pada tiap aksesori karakter. Buka **Aksesori** di studio rias, ketuk nama aksesori, lalu pilih warna dari palet.
 

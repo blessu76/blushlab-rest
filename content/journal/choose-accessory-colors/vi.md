@@ -7,6 +7,7 @@ category: design
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-11T15:00+09:00
 ---
 Trong bản iOS của Blushlab, bạn có thể chọn màu riêng cho từng phụ kiện của nhân vật. Mở mục **Phụ kiện** trong studio trang điểm, chạm vào tên món đồ rồi chọn màu trong bảng màu.
 

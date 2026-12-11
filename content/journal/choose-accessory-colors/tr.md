@@ -7,6 +7,7 @@ category: design
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-11T15:00+09:00
 ---
 Blushlab’ın iOS sürümünde bir karakterin aksesuarlarına farklı renkler verebilirsiniz. Makyaj stüdyosunda **Aksesuarlar** bölümünü açın, bir aksesuarın adına dokunun ve paletten renk seçin.
 

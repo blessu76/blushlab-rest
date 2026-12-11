@@ -6,6 +6,7 @@ lang: ko
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-11T15:00+09:00
 ---
 블러쉬랩 iOS 빌드에서는 캐릭터의 액세서리마다 색을 따로 고를 수 있습니다. 캐릭터 스튜디오의 **액세서리**에서 품목 이름을 누른 뒤 팔레트에서 색을 고르세요.
 

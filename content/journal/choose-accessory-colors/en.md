@@ -6,6 +6,7 @@ lang: en
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-11T15:00+09:00
 ---
 In the iOS build of Blushlab, you can give the accessories on a character different colors. Open **Accessories** in the character studio, tap the name of an item and pick a color from the palette.
 

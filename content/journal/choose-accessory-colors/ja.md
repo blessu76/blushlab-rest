@@ -7,6 +7,7 @@ category: design
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-11T15:00+09:00
 ---
 BlushlabのiOSビルドでは、キャラクターのアクセサリーごとに色を選べます。メイクスタジオの**アクセサリー**を開き、アイテム名をタップしてパレットから色を選びます。
 

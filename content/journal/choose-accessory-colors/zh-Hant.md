@@ -7,6 +7,7 @@ category: design
 translation_of: en
 keywords: Blushlab
 copy_review: iris 2026-12-07
+published: 2026-12-11T15:00+09:00
 ---
 在 Blushlab 的 iOS 版本中，可以為角色的每件配飾挑選不同的顏色。開啟美妝工作室的**配飾**，點選配飾名稱，再從色盤挑選顏色。
 
