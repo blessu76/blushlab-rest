@@ -45,7 +45,7 @@ jobs:
         # content/ (post sources + queue), scripts/, tests/, docs/ and ops/ are build-time only — never public raw URLs.
         run: |
           mkdir -p "$RUNNER_TEMP/site"
-          rsync -a --exclude='.git' --exclude='.github' --exclude='content' --exclude='scripts' --exclude='tests' --exclude='docs' --exclude='ops' --exclude='vendor' --exclude='*.md' ./ "$RUNNER_TEMP/site/"
+          rsync -a --exclude='.git' --exclude='.github' --exclude='.gitignore' --exclude='content' --exclude='scripts' --exclude='tests' --exclude='docs' --exclude='ops' --exclude='vendor' --exclude='*.md' --exclude='/assets/og-source.html' ./ "$RUNNER_TEMP/site/"
 
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
