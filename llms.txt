@@ -27,6 +27,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (English)
 
+- [Reopen a character look from the Gallery](https://blushlab.ipe.rest/journal/reopen-character-looks/) — 2026-12-12 — Save a character look, reopen it and try another variation.
 - [Choose colors for each accessory](https://blushlab.ipe.rest/journal/choose-accessory-colors/) — 2026-12-11 — Use the palette and the wear switches in the character studio.
 - [What is on this site](https://blushlab.ipe.rest/journal/whats-on-this-site/) — 2026-12-10 — The pages on this site, what each one is for, and how the journal works.
 - [Testing on iOS and Android](https://blushlab.ipe.rest/journal/testing-on-ios-and-android/) — 2026-12-09 — The internal iOS TestFlight build and the APK prepared for Android testing.
@@ -40,6 +41,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (한국어)
 
+- [갤러리에서 캐릭터 룩 다시 열기](https://blushlab.ipe.rest/ko/journal/reopen-character-looks/) — 2026-12-12 — 저장한 캐릭터 룩을 다시 열어 다른 색으로 꾸미는 방법입니다.
 - [액세서리마다 색 고르기](https://blushlab.ipe.rest/ko/journal/choose-accessory-colors/) — 2026-12-11 — 캐릭터 스튜디오에서 팔레트와 착용 스위치를 쓰는 방법입니다.
 - [이 사이트에 있는 것](https://blushlab.ipe.rest/ko/journal/whats-on-this-site/) — 2026-12-10 — 이 사이트의 페이지, 각 페이지의 쓰임, 저널이 돌아가는 방식입니다.
 - [iOS와 Android에서 테스트하기](https://blushlab.ipe.rest/ko/journal/testing-on-ios-and-android/) — 2026-12-09 — iOS 내부 TestFlight와 Android 내부 테스트용 APK를 준비한 이야기입니다.
