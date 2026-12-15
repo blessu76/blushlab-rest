@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-15T12:00+09:00
 ---
 Use uma área pequena da mesma cor de blush em duas posições em um personagem do Blushlab. Uma fica no centro da bochecha e a outra mais perto da maçã do rosto. Blushlab está em desenvolvimento para iOS e Android.
 

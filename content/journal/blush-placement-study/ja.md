@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-15T12:00+09:00
 ---
 Blushlabのキャラクターに、同じ色のチークを小さく入れます。一方は頬の中央から、もう一方は頬骨に少し近い位置から始めます。BlushlabはiOSとAndroid向けに開発中です。
 

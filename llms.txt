@@ -27,6 +27,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (English)
 
+- [Two places to try blush](https://blushlab.ipe.rest/journal/blush-placement-study/) — 2026-12-15 — Compare blush at the center of the cheeks and slightly higher up.
 - [Reopen a character look from the Gallery](https://blushlab.ipe.rest/journal/reopen-character-looks/) — 2026-12-12 — Save a character look, reopen it and try another variation.
 - [Choose colors for each accessory](https://blushlab.ipe.rest/journal/choose-accessory-colors/) — 2026-12-11 — Use the palette and the wear switches in the character studio.
 - [What is on this site](https://blushlab.ipe.rest/journal/whats-on-this-site/) — 2026-12-10 — The pages on this site, what each one is for, and how the journal works.
@@ -41,6 +42,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (한국어)
 
+- [블러셔 위치 두 곳](https://blushlab.ipe.rest/ko/journal/blush-placement-study/) — 2026-12-15 — 볼 한가운데와 조금 위쪽에 블러셔를 써 보고 비교해 보세요.
 - [갤러리에서 캐릭터 룩 다시 열기](https://blushlab.ipe.rest/ko/journal/reopen-character-looks/) — 2026-12-12 — 저장한 캐릭터 룩을 다시 열어 다른 색으로 꾸미는 방법입니다.
 - [액세서리마다 색 고르기](https://blushlab.ipe.rest/ko/journal/choose-accessory-colors/) — 2026-12-11 — 캐릭터 스튜디오에서 팔레트와 착용 스위치를 쓰는 방법입니다.
 - [이 사이트에 있는 것](https://blushlab.ipe.rest/ko/journal/whats-on-this-site/) — 2026-12-10 — 이 사이트의 페이지, 각 페이지의 쓰임, 저널이 돌아가는 방식입니다.

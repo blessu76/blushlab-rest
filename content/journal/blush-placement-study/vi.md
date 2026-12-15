@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-15T12:00+09:00
 ---
 Trên nhân vật Blushlab, thử dùng một mảng nhỏ cùng màu má hồng ở hai vị trí. Một kiểu bắt đầu giữa má, kiểu còn lại gần gò má hơn. Blushlab đang được phát triển cho iOS và Android.
 

@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-15T12:00+09:00
 ---
 ลองแต้มบลัชออนสีเดียวกันในพื้นที่เล็ก ๆ สองตำแหน่งบนตัวละคร Blushlab ตำแหน่งหนึ่งอยู่กลางแก้ม ส่วนอีกตำแหน่งอยู่ใกล้โหนกแก้มขึ้นมา Blushlab กำลังพัฒนาสำหรับ iOS และ Android
 

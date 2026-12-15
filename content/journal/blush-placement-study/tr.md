@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-15T12:00+09:00
 ---
 Bir Blushlab karakterinde aynı allığı iki farklı küçük alanda dene. Birine yanağın ortasından, diğerine elmacık kemiğine yakın bir yerden başla. Blushlab, iOS ve Android için geliştiriliyor.
 

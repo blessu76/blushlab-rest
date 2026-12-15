@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-15T12:00+09:00
 ---
 Sur un personnage de Blushlab, mettez un peu de la même couleur à deux endroits. Une version commence au centre de la joue, l’autre plus près de la pommette. Blushlab est en cours de développement pour iOS et Android.
 

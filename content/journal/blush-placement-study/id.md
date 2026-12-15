@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-15T12:00+09:00
 ---
 Bubuhkan sedikit perona dengan warna yang sama di dua posisi pada karakter Blushlab. Satu bermula di tengah pipi, satu lagi lebih dekat ke tulang pipi. Blushlab sedang dikembangkan untuk iOS dan Android.
 

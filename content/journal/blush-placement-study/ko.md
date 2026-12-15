@@ -6,6 +6,7 @@ lang: ko
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-15
+published: 2026-12-15T12:00+09:00
 ---
 블러쉬랩 캐릭터에 같은 색의 블러셔를 작게 써 봅니다. 하나는 볼 중앙에서, 다른 하나는 광대뼈에 조금 더 가까운 곳에서 시작합니다. 블러쉬랩은 iOS와 Android용으로 개발 중입니다.
 
