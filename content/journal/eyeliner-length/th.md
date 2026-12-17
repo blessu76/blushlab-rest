@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-17T15:30+09:00
 ---
 ลองกรีดอายไลเนอร์สองความยาวบนตัวละคร Blushlab ตัวเดิมเพื่อดูว่าเส้นรอบดวงตาเปลี่ยนไปอย่างไร Blushlab กำลังพัฒนาสำหรับ iOS และ Android
 

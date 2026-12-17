@@ -27,6 +27,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (English)
 
+- [Short and long eyeliner](https://blushlab.ipe.rest/journal/eyeliner-length/) — 2026-12-17 — Try two lengths of eyeliner on the same Blushlab character and see how each changes the eye’s outline.
 - [Two places to try blush](https://blushlab.ipe.rest/journal/blush-placement-study/) — 2026-12-15 — Compare blush at the center of the cheeks and slightly higher up.
 - [Reopen a character look from the Gallery](https://blushlab.ipe.rest/journal/reopen-character-looks/) — 2026-12-12 — Save a character look, reopen it and try another variation.
 - [Choose colors for each accessory](https://blushlab.ipe.rest/journal/choose-accessory-colors/) — 2026-12-11 — Use the palette and the wear switches in the character studio.
@@ -42,6 +43,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (한국어)
 
+- [짧은 라이너와 긴 라이너](https://blushlab.ipe.rest/ko/journal/eyeliner-length/) — 2026-12-17 — 블러쉬랩에서 같은 캐릭터에 길이가 다른 라이너를 그려 눈 윤곽이 어떻게 달라 보이는지 살펴보세요.
 - [블러셔 위치 두 곳](https://blushlab.ipe.rest/ko/journal/blush-placement-study/) — 2026-12-15 — 볼 한가운데와 조금 위쪽에 블러셔를 써 보고 비교해 보세요.
 - [갤러리에서 캐릭터 룩 다시 열기](https://blushlab.ipe.rest/ko/journal/reopen-character-looks/) — 2026-12-12 — 저장한 캐릭터 룩을 다시 열어 다른 색으로 꾸미는 방법입니다.
 - [액세서리마다 색 고르기](https://blushlab.ipe.rest/ko/journal/choose-accessory-colors/) — 2026-12-11 — 캐릭터 스튜디오에서 팔레트와 착용 스위치를 쓰는 방법입니다.

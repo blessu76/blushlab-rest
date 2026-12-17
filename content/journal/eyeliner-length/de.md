@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-17T15:30+09:00
 ---
 Probiere zwei Längen an derselben Blushlab-Figur aus und beobachte, wie sich die Augenkontur verändert. Blushlab wird für iOS und Android entwickelt.
 

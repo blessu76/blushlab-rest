@@ -6,6 +6,7 @@ lang: en
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-15
+published: 2026-12-17T15:30+09:00
 ---
 Try two lengths of eyeliner on the same Blushlab character and see how each changes the eye’s outline. Blushlab is in development for iOS and Android.
 

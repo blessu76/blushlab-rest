@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-17T15:30+09:00
 ---
 Thử hai độ dài đường kẻ trên cùng nhân vật Blushlab và quan sát đường viền mắt thay đổi thế nào. Blushlab đang được phát triển cho iOS và Android.
 

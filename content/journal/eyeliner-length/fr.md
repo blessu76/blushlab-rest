@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-17T15:30+09:00
 ---
 Essayez deux longueurs de trait sur le même personnage de Blushlab pour voir comment chacune change le contour de l’œil. Blushlab est en cours de développement pour iOS et Android.
 

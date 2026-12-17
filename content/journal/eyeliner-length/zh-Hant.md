@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-17T15:30+09:00
 ---
 在 Blushlab 的同一個角色上試兩種眼線長度，看看眼睛輪廓怎麼變。Blushlab 正在為 iOS 和 Android 開發。
 

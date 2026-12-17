@@ -6,6 +6,7 @@ lang: ko
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-15
+published: 2026-12-17T15:30+09:00
 ---
 블러쉬랩에서 같은 캐릭터에 길이가 다른 라이너를 그려 눈 윤곽이 어떻게 달라 보이는지 살펴보세요. 블러쉬랩은 iOS와 Android용으로 개발 중입니다.
 
