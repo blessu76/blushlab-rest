@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-18T14:15+09:00
 ---
 在 Blushlab 的同一款妝容中改變眉毛深淺，觀察整張臉的平衡。Blushlab 正在為 iOS 和 Android 開發。
 

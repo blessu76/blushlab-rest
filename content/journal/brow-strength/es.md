@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-18T14:15+09:00
 ---
 Compara dos intensidades de cejas y cómo afectan al equilibrio del mismo look de Blushlab. Blushlab está en desarrollo para iOS y Android.
 

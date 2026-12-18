@@ -6,6 +6,7 @@ lang: ko
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-15
+published: 2026-12-18T14:15+09:00
 ---
 같은 블러쉬랩 룩에서 눈썹의 선명도를 바꿔 얼굴 전체의 균형을 비교해 보세요. 블러쉬랩은 iOS와 Android용으로 개발 중입니다.
 

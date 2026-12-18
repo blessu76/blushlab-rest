@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-18T14:15+09:00
 ---
 Xem hai mức độ đậm của lông mày thay đổi sự cân đối của cùng một kiểu trang điểm trong Blushlab thế nào. Blushlab đang được phát triển cho iOS và Android.
 

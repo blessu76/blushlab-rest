@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-18T14:15+09:00
 ---
 Veja como duas intensidades de sobrancelha mudam o equilíbrio do mesmo visual no Blushlab. Blushlab está em desenvolvimento para iOS e Android.
 

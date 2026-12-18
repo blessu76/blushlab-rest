@@ -27,6 +27,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (English)
 
+- [Soft or defined brows](https://blushlab.ipe.rest/journal/brow-strength/) — 2026-12-18 — See how two brow intensities change the balance of the same Blushlab look.
 - [Short and long eyeliner](https://blushlab.ipe.rest/journal/eyeliner-length/) — 2026-12-17 — Try two lengths of eyeliner on the same Blushlab character and see how each changes the eye’s outline.
 - [Two places to try blush](https://blushlab.ipe.rest/journal/blush-placement-study/) — 2026-12-15 — Compare blush at the center of the cheeks and slightly higher up.
 - [Reopen a character look from the Gallery](https://blushlab.ipe.rest/journal/reopen-character-looks/) — 2026-12-12 — Save a character look, reopen it and try another variation.
@@ -43,6 +44,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (한국어)
 
+- [부드러운 눈썹과 또렷한 눈썹](https://blushlab.ipe.rest/ko/journal/brow-strength/) — 2026-12-18 — 같은 블러쉬랩 룩에서 눈썹의 선명도를 바꿔 얼굴 전체의 균형을 비교해 보세요.
 - [짧은 라이너와 긴 라이너](https://blushlab.ipe.rest/ko/journal/eyeliner-length/) — 2026-12-17 — 블러쉬랩에서 같은 캐릭터에 길이가 다른 라이너를 그려 눈 윤곽이 어떻게 달라 보이는지 살펴보세요.
 - [블러셔 위치 두 곳](https://blushlab.ipe.rest/ko/journal/blush-placement-study/) — 2026-12-15 — 볼 한가운데와 조금 위쪽에 블러셔를 써 보고 비교해 보세요.
 - [갤러리에서 캐릭터 룩 다시 열기](https://blushlab.ipe.rest/ko/journal/reopen-character-looks/) — 2026-12-12 — 저장한 캐릭터 룩을 다시 열어 다른 색으로 꾸미는 방법입니다.

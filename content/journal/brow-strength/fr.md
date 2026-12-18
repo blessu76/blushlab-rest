@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-18T14:15+09:00
 ---
 Observez comment deux intensités de sourcils modifient l’équilibre du même maquillage dans Blushlab. Blushlab est en cours de développement pour iOS et Android.
 

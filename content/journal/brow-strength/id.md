@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-18T14:15+09:00
 ---
 Lihat bagaimana dua tingkat ketegasan alis mengubah keseimbangan riasan yang sama di Blushlab. Blushlab sedang dikembangkan untuk iOS dan Android.
 

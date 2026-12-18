@@ -6,6 +6,7 @@ lang: en
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-15
+published: 2026-12-18T14:15+09:00
 ---
 See how two brow intensities change the balance of the same Blushlab look. Blushlab is in development for iOS and Android.
 

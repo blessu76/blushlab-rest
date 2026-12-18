@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-18T14:15+09:00
 ---
 ดูว่าคิ้วสองระดับความเข้มเปลี่ยนสมดุลของลุคเดิมใน Blushlab อย่างไร Blushlab กำลังพัฒนาสำหรับ iOS และ Android
 
