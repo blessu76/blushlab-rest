@@ -6,7 +6,7 @@ lang: zh-Hant
 category: design
 keywords: Blushlab
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
 在 Blushlab 保持其餘不變，比較輕盈與濃密的兩款睫毛。Blushlab 正在為 iOS 和 Android 開發。
 
@@ -14,7 +14,7 @@ copy_review:
 
 ### 可以先試什麼？
 
-先從輕盈的睫毛開始，看看眼睛能露出多少。
+先從輕盈的睫毛開始，看看眼睛看起來有多開闊。
 
 ### 可以比較什麼？
 

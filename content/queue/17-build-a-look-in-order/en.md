@@ -5,9 +5,7 @@ slug: build-a-look-in-order
 lang: en
 category: design
 keywords: Blushlab
-scheduled_for: 2026-12-12
-translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
 In Blushlab's Makeup Studio, you can use tools such as brows, eyeshadow, eyeliner, lashes, blush and lip color. Apply them step by step to build one look. Blushlab is in development for iOS and Android.
 
@@ -23,4 +21,4 @@ After each step, look at the whole face and see how the new layer sits with the 
 
 ### When should I stop?
 
-Stop when every step still reads at the normal view and the look feels finished.
+Stop when every step still shows at normal size and the look feels finished.

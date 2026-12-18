@@ -1,14 +1,14 @@
 ---
 title: レンズカラー2色、同じアイメイク
-description: Blushlabのメイクアップスタジオで、アイメイクはそのままにレンズカラーを2色比べます。
+description: Blushlabのメイクスタジオで、アイメイクはそのままにレンズカラーを2色比べます。
 slug: lens-color-compare
 lang: ja
 category: design
 keywords: Blushlab
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
-Blushlabのメイクアップスタジオで、アイメイクはそのままにレンズカラーを2色比べます。レンズカラーはメイクアップスタジオでのみ使えます。BlushlabはiOSとAndroid向けに開発中です。
+Blushlabのメイクスタジオで、アイメイクはそのままにレンズカラーを2色比べます。レンズカラーはメイクスタジオでのみ使えます。BlushlabはiOSとAndroid向けに開発中です。
 
 ## よくある質問
 

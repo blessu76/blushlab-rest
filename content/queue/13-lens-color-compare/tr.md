@@ -1,14 +1,14 @@
 ---
-title: İki lens rengi, tek göz makyajı
-description: Blushlab’de göz makyajını aynı tutarak Makyaj Stüdyosu’nda iki lens rengini karşılaştır.
+title: İki lens rengi, aynı göz makyajı
+description: Blushlab’de göz makyajını aynı tutarak Makyaj stüdyosunda iki lens rengini karşılaştır.
 slug: lens-color-compare
 lang: tr
 category: design
 keywords: Blushlab
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
-Blushlab’de göz makyajını aynı tutarak Makyaj Stüdyosu’nda iki lens rengini karşılaştır. Lens renkleri yalnızca Makyaj Stüdyosu’nda bulunur. Blushlab, iOS ve Android için geliştiriliyor.
+Blushlab’de göz makyajını aynı tutarak Makyaj stüdyosunda iki lens rengini karşılaştır. Lens renkleri yalnızca Makyaj stüdyosunda bulunur. Blushlab, iOS ve Android için geliştiriliyor.
 
 ## Sık sorulan sorular
 

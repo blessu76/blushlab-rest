@@ -1,14 +1,14 @@
 ---
-title: 兩款彩色隱形眼鏡，同一款眼妝
-description: 在 Blushlab 的彩妝工作室保持眼妝不變，比較兩款鏡片顏色。
+title: 兩款鏡片顏色，同一款眼妝
+description: 在 Blushlab 的美妝工作室保持眼妝不變，比較兩款鏡片顏色。
 slug: lens-color-compare
 lang: zh-Hant
 category: design
 keywords: Blushlab
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
-在 Blushlab 的彩妝工作室，保持眼妝不變比較兩款鏡片顏色。鏡片顏色只在彩妝工作室提供。Blushlab 正在為 iOS 和 Android 開發。
+在 Blushlab 的美妝工作室，保持眼妝不變比較兩款鏡片顏色。鏡片顏色只在美妝工作室提供。Blushlab 正在為 iOS 和 Android 開發。
 
 ## 常見問題
 

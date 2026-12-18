@@ -5,7 +5,7 @@ slug: lens-color-compare
 lang: en
 category: design
 keywords: Blushlab
-copy_review:
+copy_review: iris 2026-12-19
 ---
 In Blushlab, compare two lens colors in Makeup Studio while the eye makeup stays the same. Lens colors are available in Makeup Studio only. Blushlab is in development for iOS and Android.
 

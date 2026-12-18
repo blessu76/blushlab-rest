@@ -6,7 +6,7 @@ lang: vi
 category: design
 keywords: Blushlab
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
 Trong Blushlab, so sánh mi nhẹ với bộ mi dày hơn và giữ nguyên phần còn lại của lối trang điểm. Blushlab đang được phát triển cho iOS và Android.
 

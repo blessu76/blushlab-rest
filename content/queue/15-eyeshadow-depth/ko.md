@@ -1,11 +1,11 @@
 ---
-title: 두 깊이의 아이섀도
+title: 옅은 아이섀도, 깊은 아이섀도
 description: 블러쉬랩에서 같은 화장에 옅은 아이섀도와 깊은 아이섀도를 비교해 보세요.
 slug: eyeshadow-depth
 lang: ko
 category: design
 keywords: Blushlab
-copy_review:
+copy_review: iris 2026-12-19
 ---
 블러쉬랩에서 같은 화장에 옅은 아이섀도와 깊은 아이섀도를 비교해 보세요. 블러쉬랩은 iOS와 Android용으로 개발 중입니다.
 

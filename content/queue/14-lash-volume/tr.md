@@ -6,7 +6,7 @@ lang: tr
 category: design
 keywords: Blushlab
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
 Blushlab’de görünümün geri kalanını değiştirmeden hafif kirpikle daha dolgun bir seti karşılaştır. Blushlab, iOS ve Android için geliştiriliyor.
 
@@ -18,7 +18,7 @@ Hafif bir setle başla ve gözün ne kadar açık göründüğüne bak.
 
 ### Neyi karşılaştırmalı?
 
-Aynı görünüşe daha dolgun bir set tak ve far ile eyeliner ile nasıl durduğuna bak.
+Aynı görünüme daha dolgun bir set tak ve far ve eyeliner ile nasıl durduğuna bak.
 
 ### Ne zaman durmalı?
 

@@ -6,7 +6,7 @@ lang: fr
 category: design
 keywords: Blushlab
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
 Dans Blushlab, comparez des cils légers et un jeu plus volumineux sans changer le reste du look. Blushlab est en cours de développement pour iOS et Android.
 

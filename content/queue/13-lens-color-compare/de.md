@@ -6,7 +6,7 @@ lang: de
 category: design
 keywords: Blushlab
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
 Vergleiche in Blushlab zwei Linsenfarben im Make-up-Studio bei gleichem Augen-Make-up. Linsenfarben gibt es nur im Make-up-Studio. Blushlab wird für iOS und Android entwickelt.
 

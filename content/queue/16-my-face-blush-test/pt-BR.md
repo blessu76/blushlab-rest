@@ -5,22 +5,21 @@ slug: my-face-blush-test
 lang: pt-BR
 category: design
 keywords: Blushlab
-scheduled_for: 2026-12-11
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
 No Meu rosto, do Blushlab, você pode usar ferramentas como o blush na sua própria foto. Experimente uma camada suave e depois uma mais forte, e compare as duas. Blushlab está em desenvolvimento para iOS e Android. Na versão atual, a foto é processada apenas no seu dispositivo.
 
 ## Perguntas frequentes
 
-### O que devo experimentar primeiro?
+### O que vale testar primeiro?
 
 Use o blush em uma bochecha com um toque leve e depois intensifique um pouco.
 
-### O que devo comparar?
+### O que posso comparar?
 
 Veja a versão suave e a forte lado a lado sobre a sua pele.
 
-### Quando devo parar?
+### Quando posso parar?
 
 Fique com a versão que, no tamanho normal, ainda pareça você.

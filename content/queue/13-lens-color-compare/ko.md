@@ -5,7 +5,7 @@ slug: lens-color-compare
 lang: ko
 category: design
 keywords: Blushlab
-copy_review:
+copy_review: iris 2026-12-19
 ---
 블러쉬랩 메이크업 스튜디오에서 눈 화장은 그대로 두고 렌즈 색 두 가지를 비교해 보세요. 렌즈 색은 메이크업 스튜디오에서만 쓸 수 있습니다. 블러쉬랩은 iOS와 Android용으로 개발 중입니다.
 
@@ -21,4 +21,4 @@ copy_review:
 
 ### 어디서 멈추면 좋을까요?
 
-눈이 얼마나 눈에 띄길 원하는지에 맞는 렌즈 색을 고르세요.
+눈매를 얼마나 돋보이게 하고 싶은지에 맞춰 렌즈 색을 고르세요.

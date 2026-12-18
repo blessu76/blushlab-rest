@@ -5,7 +5,7 @@ slug: lash-volume
 lang: en
 category: design
 keywords: Blushlab
-copy_review:
+copy_review: iris 2026-12-19
 ---
 In Blushlab, compare light lashes with a fuller set while the rest of the look stays the same. Blushlab is in development for iOS and Android.
 

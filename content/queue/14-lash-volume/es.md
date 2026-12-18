@@ -6,7 +6,7 @@ lang: es
 category: design
 keywords: Blushlab
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
 En Blushlab, compara unas pestañas ligeras con otras con más volumen sin tocar el resto del look. Blushlab está en desarrollo para iOS y Android.
 

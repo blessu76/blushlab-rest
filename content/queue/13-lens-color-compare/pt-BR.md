@@ -1,14 +1,14 @@
 ---
 title: Duas cores de lente, uma mesma maquiagem de olhos
-description: No Blushlab, compare duas cores de lente no Estúdio de maquiagem com a maquiagem dos olhos igual.
+description: No Blushlab, compare duas cores de lente no Estúdio de maquiagem sem mudar a maquiagem dos olhos.
 slug: lens-color-compare
 lang: pt-BR
 category: design
 keywords: Blushlab
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
-No Blushlab, compare duas cores de lente no Estúdio de maquiagem com a maquiagem dos olhos igual. As cores de lente só existem no Estúdio de maquiagem. Blushlab está em desenvolvimento para iOS e Android.
+No Blushlab, compare duas cores de lente no Estúdio de maquiagem sem mudar a maquiagem dos olhos. As cores de lente só existem no Estúdio de maquiagem. Blushlab está em desenvolvimento para iOS e Android.
 
 ## Perguntas frequentes
 

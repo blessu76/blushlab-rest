@@ -1,14 +1,14 @@
 ---
 title: 2つの濃さのアイシャドウ
-description: Blushlabで同じアイメイクに、淡いアイシャドウと深いアイシャドウを比べます。
+description: Blushlabで同じアイメイクに、淡いアイシャドウと濃いアイシャドウを比べます。
 slug: eyeshadow-depth
 lang: ja
 category: design
 keywords: Blushlab
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
-Blushlabで同じアイメイクに、淡いアイシャドウと深いアイシャドウを比べます。BlushlabはiOSとAndroid向けに開発中です。
+Blushlabで同じアイメイクに、淡いアイシャドウと濃いアイシャドウを比べます。BlushlabはiOSとAndroid向けに開発中です。
 
 ## よくある質問
 
@@ -18,7 +18,7 @@ Blushlabで同じアイメイクに、淡いアイシャドウと深いアイシ
 
 ### 何を比べたらいいですか？
 
-同じ色系統の深い色に替え、アイライナーとつけまつげはそのままにします。
+同じ色系統の濃い色に替え、アイライナーとまつげはそのままにします。
 
 ### どのあたりで止めればいいですか？
 

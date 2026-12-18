@@ -5,8 +5,7 @@ slug: build-a-look-in-order
 lang: ko
 category: design
 keywords: Blushlab
-scheduled_for: 2026-12-12
-copy_review:
+copy_review: iris 2026-12-19
 ---
 블러쉬랩의 메이크업 스튜디오에서는 눈썹, 섀도, 라이너, 속눈썹, 블러셔, 립 같은 도구를 쓸 수 있어요. 단계별로 하나씩 얹어 한 룩을 만들어 보세요. 블러쉬랩은 iOS와 Android용으로 개발 중입니다.
 

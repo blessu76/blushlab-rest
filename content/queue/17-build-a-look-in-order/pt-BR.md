@@ -1,26 +1,25 @@
 ---
 title: Monte um look em ordem
-description: No Estúdio de maquiagem do Blushlab, empilhe ferramentas passo a passo para montar um look.
+description: No Estúdio de maquiagem do Blushlab, aplique as ferramentas passo a passo para montar um look.
 slug: build-a-look-in-order
 lang: pt-BR
 category: design
 keywords: Blushlab
-scheduled_for: 2026-12-12
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
 No Estúdio de maquiagem do Blushlab, você pode usar ferramentas como sobrancelhas, sombra, delineador, cílios, blush e batom. Aplique-as passo a passo para montar um look. Blushlab está em desenvolvimento para iOS e Android.
 
 ## Perguntas frequentes
 
-### O que devo experimentar primeiro?
+### O que vale testar primeiro?
 
 Comece pelas sobrancelhas e depois adicione sombra, delineador, cílios, blush e batom nessa ordem.
 
-### O que devo comparar?
+### O que posso comparar?
 
 Depois de cada passo, olhe o rosto inteiro e veja como a nova camada combina com a anterior.
 
-### Quando devo parar?
+### Quando posso parar?
 
 Pare quando cada passo ainda aparecer no tamanho normal e o look parecer pronto.

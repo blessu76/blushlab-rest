@@ -6,7 +6,7 @@ lang: de
 category: design
 keywords: Blushlab
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
 Vergleiche in Blushlab leichte Wimpern mit einem volleren Satz, ohne den Rest des Looks zu ändern. Blushlab wird für iOS und Android entwickelt.
 

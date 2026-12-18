@@ -5,7 +5,7 @@ slug: lash-volume
 lang: ko
 category: design
 keywords: Blushlab
-copy_review:
+copy_review: iris 2026-12-19
 ---
 블러쉬랩에서 나머지는 그대로 두고 가벼운 속눈썹과 풍성한 속눈썹을 비교해 보세요. 블러쉬랩은 iOS와 Android용으로 개발 중입니다.
 
@@ -17,7 +17,7 @@ copy_review:
 
 ### 무엇을 비교할까요?
 
-같은 화장에 더 풍성한 속눈썹을 해 보고, 아이섀도와 아이라이너와 어떻게 어울리는지 보세요.
+같은 화장에 더 풍성한 속눈썹을 얹어 보고, 아이섀도, 아이라이너와 어떻게 어울리는지 보세요.
 
 ### 어디서 멈추면 좋을까요?
 

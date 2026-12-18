@@ -5,22 +5,21 @@ slug: my-face-blush-test
 lang: tr
 category: design
 keywords: Blushlab
-scheduled_for: 2026-12-11
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
 Blushlab'ın Yüzüm modunda allık gibi araçları kendi fotoğrafında kullanabilirsin. Önce açık bir kat, sonra daha koyu bir kat sür ve ikisini karşılaştır. Blushlab, iOS ve Android için geliştiriliyor. Mevcut sürümde fotoğraf yalnızca cihazında işlenir.
 
 ## Sık sorulan sorular
 
-### İlk olarak neyi denemeliyim?
+### Önce neyi denemeli?
 
 Allığı bir yanağa hafif bir dokunuşla uygula, sonra biraz koyulaştır.
 
-### Neyi karşılaştırmalıyım?
+### Neyi karşılaştırmalı?
 
 Açık ve koyu sürümü teninin üzerinde yan yana incele.
 
-### Ne zaman durmalıyım?
+### Ne zaman durmalı?
 
 Normal boyutta bakınca hâlâ sana benzeyen sürümü seç.

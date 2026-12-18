@@ -1,12 +1,12 @@
 ---
-title: Eyeshadow dalam dua kedalaman
+title: Eyeshadow dalam dua tingkat kepekatan
 description: Di Blushlab, bandingkan eyeshadow tipis dengan yang lebih pekat pada tampilan yang sama.
 slug: eyeshadow-depth
 lang: id
 category: design
 keywords: Blushlab
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
 Di Blushlab, bandingkan eyeshadow tipis dengan yang lebih pekat pada tampilan yang sama. Blushlab sedang dikembangkan untuk iOS dan Android.
 
@@ -22,4 +22,4 @@ Ganti ke rona lebih pekat dari keluarga yang sama dan biarkan eyeliner serta bul
 
 ### Kapan bisa berhenti?
 
-Pilih kedalamannya sesuai seberapa jelas Anda ingin mata terlihat.
+Pilih tingkat kepekatannya sesuai seberapa jelas kamu ingin mata terlihat.

@@ -6,7 +6,7 @@ lang: th
 category: design
 keywords: Blushlab
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
 ใน Blushlab เปรียบเทียบอายแชโดว์อ่อนกับอายแชโดว์เข้มบนลุคเดียวกัน Blushlab กำลังพัฒนาสำหรับ iOS และ Android
 

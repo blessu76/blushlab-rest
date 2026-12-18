@@ -5,8 +5,7 @@ slug: my-face-blush-test
 lang: ko
 category: design
 keywords: Blushlab
-scheduled_for: 2026-12-11
-copy_review:
+copy_review: iris 2026-12-19
 ---
 블러쉬랩의 내 얼굴 모드에서는 내 사진에 블러셔 같은 도구를 쓸 수 있어요. 연하게 한 번, 더 진하게 한 번 얹어 두 가지를 비교해 보세요. 블러쉬랩은 iOS와 Android용으로 개발 중입니다. 현재 빌드에서 사진은 기기 안에서만 처리됩니다.
 

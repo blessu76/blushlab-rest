@@ -1,14 +1,14 @@
 ---
 title: İki yoğunlukta far
-description: Blushlab’de aynı görünüşte açık bir far ile daha koyu bir farı karşılaştır.
+description: Blushlab’de aynı görünümde açık bir far ile daha koyu bir farı karşılaştır.
 slug: eyeshadow-depth
 lang: tr
 category: design
 keywords: Blushlab
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
-Blushlab’de aynı görünüşte açık bir far ile daha koyu bir farı karşılaştır. Blushlab, iOS ve Android için geliştiriliyor.
+Blushlab’de aynı görünümde açık bir far ile daha koyu bir farı karşılaştır. Blushlab, iOS ve Android için geliştiriliyor.
 
 ## Sık sorulan sorular
 

@@ -6,7 +6,7 @@ lang: th
 category: design
 keywords: Blushlab
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
 ใน Blushlab เปรียบเทียบสีเลนส์สองสีในสตูดิโอแต่งหน้า โดยคงการแต่งตาแบบเดิม สีเลนส์มีเฉพาะในสตูดิโอแต่งหน้า Blushlab กำลังพัฒนาสำหรับ iOS และ Android
 

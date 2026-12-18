@@ -1,14 +1,14 @@
 ---
-title: Lidschatten in zwei Tiefen
-description: Vergleiche in Blushlab einen hellen Lidschatten mit einem tieferen im selben Look.
+title: Lidschatten in zwei Farbtiefen
+description: Vergleiche in Blushlab einen hellen Lidschatten mit einem dunkleren im selben Look.
 slug: eyeshadow-depth
 lang: de
 category: design
 keywords: Blushlab
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
-Vergleiche in Blushlab einen hellen Lidschatten mit einem tieferen im selben Look. Blushlab wird für iOS und Android entwickelt.
+Vergleiche in Blushlab einen hellen Lidschatten mit einem dunkleren im selben Look. Blushlab wird für iOS und Android entwickelt.
 
 ## Häufige Fragen
 
@@ -18,8 +18,8 @@ Fang mit einer leichten Schicht Lidschatten an und schau, wie viel vom Lid sie d
 
 ### Was soll ich vergleichen?
 
-Wechsle zu einem tieferen Ton derselben Familie und lass Eyeliner und Wimpern gleich.
+Wechsle zu einem dunkleren Ton derselben Farbfamilie und lass Eyeliner und Wimpern gleich.
 
 ### Wann kann ich aufhören?
 
-Wähle die Tiefe danach, wie stark die Augen wirken sollen.
+Wähle die Farbtiefe danach, wie stark die Augen wirken sollen.

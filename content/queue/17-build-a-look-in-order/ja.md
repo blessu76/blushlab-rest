@@ -5,9 +5,8 @@ slug: build-a-look-in-order
 lang: ja
 category: design
 keywords: Blushlab
-scheduled_for: 2026-12-12
 translation_of: en
-copy_review:
+copy_review: iris 2026-12-19
 ---
 Blushlabのメイクアップスタジオでは、眉、アイシャドウ、アイライン、まつげ、チーク、リップなどの道具を使えます。ひとつずつ順番にのせて、ひとつのルックを作りましょう。BlushlabはiOSとAndroid向けに開発中です。
 
