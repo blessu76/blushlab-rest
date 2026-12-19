@@ -6,6 +6,7 @@ lang: ko
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-15
+published: 2026-12-19T13:45+09:00
 ---
 블러쉬랩에서 눈 화장은 그대로 두고 비슷한 계열의 립 색 두 가지를 비교해 보세요. 블러쉬랩은 iOS와 Android용으로 개발 중입니다.
 

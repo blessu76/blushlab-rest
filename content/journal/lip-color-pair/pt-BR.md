@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-19T13:45+09:00
 ---
 Compare dois tons próximos de batom no Blushlab com a maquiagem dos olhos igual. Blushlab está em desenvolvimento para iOS e Android.
 

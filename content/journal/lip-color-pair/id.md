@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-19T13:45+09:00
 ---
 Bandingkan dua rona bibir yang serumpun di Blushlab dengan rias mata yang sama. Blushlab sedang dikembangkan untuk iOS dan Android.
 

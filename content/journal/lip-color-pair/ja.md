@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-19T13:45+09:00
 ---
 Blushlabでアイメイクはそのままに、同系色のリップを2つ比べます。BlushlabはiOSとAndroid向けに開発中です。
 

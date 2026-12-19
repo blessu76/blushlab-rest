@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-19T13:45+09:00
 ---
 在 Blushlab 保持眼妝不變，試試兩個相近的唇色。Blushlab 正在為 iOS 和 Android 開發。
 

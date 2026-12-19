@@ -6,6 +6,7 @@ lang: en
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-15
+published: 2026-12-19T13:45+09:00
 ---
 In Blushlab, compare two related lip colors while keeping the eye makeup steady. Blushlab is in development for iOS and Android.
 

@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-19T13:45+09:00
 ---
 Comparez deux couleurs de lèvres de la même famille dans Blushlab en gardant le maquillage des yeux. Blushlab est en cours de développement pour iOS et Android.
 
