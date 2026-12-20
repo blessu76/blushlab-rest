@@ -6,6 +6,7 @@ lang: ko
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-15
+published: 2026-12-20T16:15+09:00
 ---
 블러쉬랩 캐릭터 두 명에게 같은 메이크업 색 세 가지를 써 보세요. 블러쉬랩은 iOS와 Android용으로 개발 중입니다.
 

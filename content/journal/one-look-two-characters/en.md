@@ -6,6 +6,7 @@ lang: en
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-15
+published: 2026-12-20T16:15+09:00
 ---
 Try the same three makeup colors on two Blushlab characters. Blushlab is in development for iOS and Android.
 

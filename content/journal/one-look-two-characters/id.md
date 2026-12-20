@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-20T16:15+09:00
 ---
 Coba tiga warna riasan yang sama pada dua karakter Blushlab. Blushlab sedang dikembangkan untuk iOS dan Android.
 

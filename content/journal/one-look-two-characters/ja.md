@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-15
+published: 2026-12-20T16:15+09:00
 ---
 Blushlabの2人のキャラクターに同じ3色を使います。BlushlabはiOSとAndroid向けに開発中です。
 
