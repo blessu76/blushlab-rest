@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-21T12:30+09:00
 ---
 Dans Blushlab, comparez deux couleurs de lentilles dans le Studio de maquillage sans changer le maquillage des yeux. Les couleurs de lentilles ne sont disponibles que dans le Studio de maquillage. Blushlab est en cours de développement pour iOS et Android.
 

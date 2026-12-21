@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-21T12:30+09:00
 ---
 Blushlab’de göz makyajını aynı tutarak Makyaj stüdyosunda iki lens rengini karşılaştır. Lens renkleri yalnızca Makyaj stüdyosunda bulunur. Blushlab, iOS ve Android için geliştiriliyor.
 

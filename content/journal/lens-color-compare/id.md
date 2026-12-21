@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-21T12:30+09:00
 ---
 Di Blushlab, bandingkan dua warna lensa di Studio Rias dengan rias mata yang sama. Warna lensa hanya ada di Studio Rias. Blushlab sedang dikembangkan untuk iOS dan Android.
 

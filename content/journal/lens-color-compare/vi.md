@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-21T12:30+09:00
 ---
 Trong Blushlab, so sánh hai màu kính áp tròng ở Studio trang điểm và giữ nguyên phần trang điểm mắt. Màu kính áp tròng chỉ có ở Studio trang điểm. Blushlab đang được phát triển cho iOS và Android.
 

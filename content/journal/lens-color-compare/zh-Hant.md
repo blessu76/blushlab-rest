@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-21T12:30+09:00
 ---
 在 Blushlab 的美妝工作室，保持眼妝不變比較兩款鏡片顏色。鏡片顏色只在美妝工作室提供。Blushlab 正在為 iOS 和 Android 開發。
 

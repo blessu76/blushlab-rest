@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-21T12:30+09:00
 ---
 No Blushlab, compare duas cores de lente no Estúdio de maquiagem sem mudar a maquiagem dos olhos. As cores de lente só existem no Estúdio de maquiagem. Blushlab está em desenvolvimento para iOS e Android.
 

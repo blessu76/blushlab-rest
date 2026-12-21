@@ -27,6 +27,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (English)
 
+- [Two lens colors, one eye look](https://blushlab.ipe.rest/journal/lens-color-compare/) — 2026-12-21 — In Blushlab, compare two lens colors in Makeup Studio while the eye makeup stays the same.
 - [One palette on two characters](https://blushlab.ipe.rest/journal/one-look-two-characters/) — 2026-12-20 — Try the same three makeup colors on two Blushlab characters.
 - [Two lip shades in one palette](https://blushlab.ipe.rest/journal/lip-color-pair/) — 2026-12-19 — In Blushlab, compare two related lip colors while keeping the eye makeup steady.
 - [Soft or defined brows](https://blushlab.ipe.rest/journal/brow-strength/) — 2026-12-18 — See how two brow intensities change the balance of the same Blushlab look.
@@ -46,6 +47,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (한국어)
 
+- [렌즈 색 두 가지, 같은 눈 화장](https://blushlab.ipe.rest/ko/journal/lens-color-compare/) — 2026-12-21 — 블러쉬랩 메이크업 스튜디오에서 눈 화장은 그대로 두고 렌즈 색 두 가지를 비교해 보세요.
 - [두 캐릭터에 같은 팔레트](https://blushlab.ipe.rest/ko/journal/one-look-two-characters/) — 2026-12-20 — 블러쉬랩 캐릭터 두 명에게 같은 메이크업 색 세 가지를 써 보세요.
 - [한 팔레트에서 고른 두 립 색](https://blushlab.ipe.rest/ko/journal/lip-color-pair/) — 2026-12-19 — 블러쉬랩에서 눈 화장은 그대로 두고 비슷한 계열의 립 색 두 가지를 비교해 보세요.
 - [부드러운 눈썹과 또렷한 눈썹](https://blushlab.ipe.rest/ko/journal/brow-strength/) — 2026-12-18 — 같은 블러쉬랩 룩에서 눈썹의 선명도를 바꿔 얼굴 전체의 균형을 비교해 보세요.
