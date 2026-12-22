@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-22T17:00+09:00
 ---
 Di Blushlab, bandingkan bulu mata ringan dengan yang lebih tebal tanpa mengubah sisa tampilan. Blushlab sedang dikembangkan untuk iOS dan Android.
 

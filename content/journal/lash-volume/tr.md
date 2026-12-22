@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-22T17:00+09:00
 ---
 Blushlab’de görünümün geri kalanını değiştirmeden hafif kirpikle daha dolgun bir seti karşılaştır. Blushlab, iOS ve Android için geliştiriliyor.
 

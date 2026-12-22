@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-22T17:00+09:00
 ---
 ใน Blushlab เปรียบเทียบขนตาบางเบากับขนตาหนาฟู โดยคงส่วนที่เหลือของลุคไว้ Blushlab กำลังพัฒนาสำหรับ iOS และ Android
 

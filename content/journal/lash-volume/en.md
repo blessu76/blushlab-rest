@@ -6,6 +6,7 @@ lang: en
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-19
+published: 2026-12-22T17:00+09:00
 ---
 In Blushlab, compare light lashes with a fuller set while the rest of the look stays the same. Blushlab is in development for iOS and Android.
 

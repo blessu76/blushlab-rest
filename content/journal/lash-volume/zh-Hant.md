@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-22T17:00+09:00
 ---
 在 Blushlab 保持其餘不變，比較輕盈與濃密的兩款睫毛。Blushlab 正在為 iOS 和 Android 開發。
 

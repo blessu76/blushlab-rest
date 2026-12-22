@@ -6,6 +6,7 @@ lang: ko
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-19
+published: 2026-12-22T17:00+09:00
 ---
 블러쉬랩에서 나머지는 그대로 두고 가벼운 속눈썹과 풍성한 속눈썹을 비교해 보세요. 블러쉬랩은 iOS와 Android용으로 개발 중입니다.
 
