@@ -6,6 +6,7 @@ lang: ko
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-19
+published: 2026-12-23T13:15+09:00
 ---
 블러쉬랩에서 같은 화장에 옅은 아이섀도와 깊은 아이섀도를 비교해 보세요. 블러쉬랩은 iOS와 Android용으로 개발 중입니다.
 

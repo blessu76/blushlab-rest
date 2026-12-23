@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-23T13:15+09:00
 ---
 在 Blushlab 同一款眼妝上，比較淺色與較深的眼影。Blushlab 正在為 iOS 和 Android 開發。
 

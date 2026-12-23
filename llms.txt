@@ -27,6 +27,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (English)
 
+- [Shadow at two depths](https://blushlab.ipe.rest/journal/eyeshadow-depth/) — 2026-12-23 — In Blushlab, compare a light eyeshadow with a deeper one on the same look.
 - [Light lashes, full lashes](https://blushlab.ipe.rest/journal/lash-volume/) — 2026-12-22 — In Blushlab, compare light lashes with a fuller set while the rest of the look stays the same.
 - [Two lens colors, one eye look](https://blushlab.ipe.rest/journal/lens-color-compare/) — 2026-12-21 — In Blushlab, compare two lens colors in Makeup Studio while the eye makeup stays the same.
 - [One palette on two characters](https://blushlab.ipe.rest/journal/one-look-two-characters/) — 2026-12-20 — Try the same three makeup colors on two Blushlab characters.
@@ -48,6 +49,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (한국어)
 
+- [옅은 아이섀도, 깊은 아이섀도](https://blushlab.ipe.rest/ko/journal/eyeshadow-depth/) — 2026-12-23 — 블러쉬랩에서 같은 화장에 옅은 아이섀도와 깊은 아이섀도를 비교해 보세요.
 - [가벼운 속눈썹, 풍성한 속눈썹](https://blushlab.ipe.rest/ko/journal/lash-volume/) — 2026-12-22 — 블러쉬랩에서 나머지는 그대로 두고 가벼운 속눈썹과 풍성한 속눈썹을 비교해 보세요.
 - [렌즈 색 두 가지, 같은 눈 화장](https://blushlab.ipe.rest/ko/journal/lens-color-compare/) — 2026-12-21 — 블러쉬랩 메이크업 스튜디오에서 눈 화장은 그대로 두고 렌즈 색 두 가지를 비교해 보세요.
 - [두 캐릭터에 같은 팔레트](https://blushlab.ipe.rest/ko/journal/one-look-two-characters/) — 2026-12-20 — 블러쉬랩 캐릭터 두 명에게 같은 메이크업 색 세 가지를 써 보세요.

@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-23T13:15+09:00
 ---
 Trong Blushlab, so sánh phấn mắt nhạt với phấn mắt đậm hơn trên cùng một lối trang điểm. Blushlab đang được phát triển cho iOS và Android.
 

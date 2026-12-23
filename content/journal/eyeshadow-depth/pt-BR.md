@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-23T13:15+09:00
 ---
 No Blushlab, compare uma sombra clara com outra mais intensa no mesmo look. Blushlab está em desenvolvimento para iOS e Android.
 

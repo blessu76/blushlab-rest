@@ -6,6 +6,7 @@ lang: en
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-19
+published: 2026-12-23T13:15+09:00
 ---
 In Blushlab, compare a light eyeshadow with a deeper one on the same look. Blushlab is in development for iOS and Android.
 
