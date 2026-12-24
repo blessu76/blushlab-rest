@@ -1,4 +1,4 @@
-"""Header language select = ipe_web_kit.langswitch (v0.7.2): one select per page in the header, all 12 languages, the page's own
+"""Header language select = ipe_web_kit.langswitch (v0.10.0): one select per page in the header, all 12 languages, the page's own
 language selected, same page in each language; privacy/terms only in the footer; no footer language row; dropped-language
 addresses (pt zh ar hi ru) are redirect pages that are not in the sitemap."""
 import re
