@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-24T14:30+09:00
 ---
 En Mi rostro, de Blushlab, puedes usar herramientas como el rubor en tu propia foto. Prueba una capa suave y luego una más fuerte, y compara las dos. Blushlab está en desarrollo para iOS y Android. En la versión actual, la foto se procesa solo en tu dispositivo.
 

@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-24T14:30+09:00
 ---
 在 Blushlab 的「我的臉」模式中，你可以在自己的照片上使用腮紅等工具。先上一層淡的，再上一層濃的，把兩者比較看看。Blushlab 正在為 iOS 和 Android 開發。目前的版本中，照片只在你的裝置上處理。
 

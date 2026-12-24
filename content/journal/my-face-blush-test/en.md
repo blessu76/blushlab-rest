@@ -6,6 +6,7 @@ lang: en
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-19
+published: 2026-12-24T14:30+09:00
 ---
 In Blushlab's My Face, apply tools such as blush on your own photo. Try a light layer, then a stronger one, and compare the two. Blushlab is in development for iOS and Android. In the current build, the photo is handled only on your device.
 

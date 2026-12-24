@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-24T14:30+09:00
 ---
 Di Wajahku, Blushlab, kamu bisa memakai alat seperti perona pipi pada fotomu sendiri. Coba satu lapis tipis, lalu satu lapis lebih tebal, dan bandingkan keduanya. Blushlab sedang dikembangkan untuk iOS dan Android. Di versi saat ini, foto hanya diproses di perangkatmu.
 

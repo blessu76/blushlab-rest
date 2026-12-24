@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-24T14:30+09:00
 ---
 Blushlabの「自分の顔」では、自分の写真にチークなどの道具を使えます。薄く一度、濃く一度のせて、二つを比べてみましょう。BlushlabはiOSとAndroid向けに開発中です。現在のビルドでは、写真は端末の中だけで処理されます。
 

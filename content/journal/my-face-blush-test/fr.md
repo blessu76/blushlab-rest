@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-24T14:30+09:00
 ---
 Dans le mode Mon visage de Blushlab, vous pouvez utiliser des outils comme le blush sur votre propre photo. Essayez une couche légère, puis une plus forte, et comparez les deux. Blushlab est en cours de développement pour iOS et Android. Dans la version actuelle, la photo n’est traitée que sur votre appareil.
 

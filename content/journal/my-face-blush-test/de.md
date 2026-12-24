@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-24T14:30+09:00
 ---
 In „Mein Gesicht“ von Blushlab kannst du Werkzeuge wie Rouge auf deinem eigenen Foto verwenden. Probiere eine zarte Schicht und dann eine kräftigere und vergleiche beide. Blushlab wird für iOS und Android entwickelt. In der aktuellen Version wird das Foto nur auf deinem Gerät verarbeitet.
 
