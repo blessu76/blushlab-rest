@@ -20,8 +20,7 @@ echo "== 4/5 sitemap"; python3 scripts/check_sitemap.py
 echo "== 5/5 geo checks"
 # Run the kit's geocheck (GEO/SEO rules) over exactly what we publish: the same "repo root minus sources"
 # assembly the deploy workflow uploads, so build-time sources (content/, scripts/, assets/og-source.html, *.md)
-# are not judged as pages.
-site="$(mktemp -d)"
+# are not judged as pages. Reuse $site from step 3 (one temp dir, cleaned by the EXIT trap).
 rsync -a --exclude='.git' --exclude='.github' --exclude='.gitignore' --exclude='content' --exclude='scripts' \
   --exclude='tests' --exclude='docs' --exclude='ops' --exclude='vendor' --exclude='*.md' --exclude='/assets/og-source.html' \
   ./ "$site/"
