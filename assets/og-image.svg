@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Avenir Next, Avenir, Helvetica, Arial, sans-serif">
+  <defs>
+    <radialGradient id="glowPink" cx="0.78" cy="0.48" r="0.62">
+      <stop offset="0" stop-color="#E8608C" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#E8608C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowSoft" cx="0.08" cy="0.06" r="0.5">
+      <stop offset="0" stop-color="#FF9EBE" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FF9EBE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb" cx="0.38" cy="0.30" r="0.85">
+      <stop offset="0" stop-color="#FFE3EC"/>
+      <stop offset="0.55" stop-color="#F4A3BE"/>
+      <stop offset="1" stop-color="#A8325A"/>
+    </radialGradient>
+    <radialGradient id="orbHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.55" stop-color="#F4A3BE" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#F4A3BE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#FFF8FA"/>
+  <rect width="1200" height="630" fill="url(#glowSoft)"/>
+  <rect width="1200" height="630" fill="url(#glowPink)"/>
+
+  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#E8C4D2" stroke-width="1"/>
+
+  <g transform="translate(940 300) scale(2.4) translate(-32 -32)">
+    <circle cx="32" cy="32" r="46" fill="url(#orbHalo)" stroke="none"/>
+    <circle cx="32" cy="32" r="22" fill="url(#orb)" stroke="#A8325A" stroke-width="2"/>
+    <path d="M14 30 L50 30" stroke="#A8325A" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+    <ellipse cx="32" cy="44" rx="9" ry="4" fill="#C2456E"/>
+  </g>
+
+  <text x="82" y="150" fill="#A8325A" font-size="20" letter-spacing="3.2" font-weight="600">K-BEAUTY, SIMPLIFIED</text>
+
+  <text x="78" y="318" font-size="144" font-weight="700" letter-spacing="-3" fill="#2B1A22">Blush<tspan fill="#A8325A">lab</tspan></text>
+
+  <text x="84" y="400" fill="#6B4A57" font-size="30" letter-spacing="0.6">Your routine, made simple.</text>
+
+  <text x="84" y="462" fill="#6B4A57" font-size="20" letter-spacing="2.4" font-weight="500">BLUSHLAB.IPE.REST</text>
+
+  <rect x="82" y="498" width="470" height="56" rx="28" fill="none" stroke="#D9739A" stroke-width="2" stroke-dasharray="10 7"/>
+  <text x="317" y="534" fill="#A8325A" font-size="20" letter-spacing="0.6" text-anchor="middle">In development for iOS and Android</text>
+</svg>
