@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-25T13:45+09:00
 ---
 Im Make-up-Studio von Blushlab kannst du Werkzeuge wie Augenbrauen, Lidschatten, Eyeliner, Wimpern, Rouge und Lippenstift verwenden. Trage sie Schritt für Schritt auf, um einen Look aufzubauen. Blushlab wird für iOS und Android entwickelt.
 

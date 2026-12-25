@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-25T13:45+09:00
 ---
 No Estúdio de maquiagem do Blushlab, você pode usar ferramentas como sobrancelhas, sombra, delineador, cílios, blush e batom. Aplique-as passo a passo para montar um look. Blushlab está em desenvolvimento para iOS e Android.
 

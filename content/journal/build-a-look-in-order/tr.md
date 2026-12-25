@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-25T13:45+09:00
 ---
 Blushlab'ın Makyaj stüdyosunda kaş, far, eyeliner, kirpik, allık ve ruj gibi araçları kullanabilirsin. Bir görünüm oluşturmak için bunları adım adım uygula. Blushlab, iOS ve Android için geliştiriliyor.
 

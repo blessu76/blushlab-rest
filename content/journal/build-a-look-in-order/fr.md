@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-25T13:45+09:00
 ---
 Dans le Studio de maquillage de Blushlab, vous pouvez utiliser des outils comme les sourcils, le fard à paupières, l’eye-liner, les cils, le blush et le rouge à lèvres. Appliquez-les étape par étape pour créer un look. Blushlab est en cours de développement pour iOS et Android.
 

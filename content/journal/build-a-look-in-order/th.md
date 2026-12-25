@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-25T13:45+09:00
 ---
 ในสตูดิโอแต่งหน้าของ Blushlab คุณใช้เครื่องมืออย่างคิ้ว อายแชโดว์ อายไลเนอร์ ขนตา บลัชออน และลิปได้ ลงทีละขั้นตอนเพื่อสร้างลุคหนึ่ง Blushlab กำลังพัฒนาสำหรับ iOS และ Android
 

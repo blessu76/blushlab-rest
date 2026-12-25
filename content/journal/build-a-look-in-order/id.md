@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-25T13:45+09:00
 ---
 Di Studio rias Blushlab, kamu bisa memakai alat seperti alis, perona mata, eyeliner, bulu mata, perona pipi, dan lipstik. Pakailah langkah demi langkah untuk menyusun satu tampilan. Blushlab sedang dikembangkan untuk iOS dan Android.
 

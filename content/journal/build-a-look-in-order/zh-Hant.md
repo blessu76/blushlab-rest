@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-25T13:45+09:00
 ---
 在 Blushlab 的美妝工作室中，你可以使用眉毛、眼影、眼線、睫毛、腮紅、唇彩等工具。一步一步地依序堆疊，完成一個妝容。Blushlab 正在為 iOS 和 Android 開發。
 

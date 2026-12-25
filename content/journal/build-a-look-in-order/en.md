@@ -6,6 +6,7 @@ lang: en
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-19
+published: 2026-12-25T13:45+09:00
 ---
 In Blushlab's Makeup Studio, you can use tools such as brows, eyeshadow, eyeliner, lashes, blush and lip color. Apply them step by step to build one look. Blushlab is in development for iOS and Android.
 
