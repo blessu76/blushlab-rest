@@ -27,6 +27,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (English)
 
+- [Paint with a finger brush](https://blushlab.ipe.rest/journal/finger-brush-mode/) — 2026-12-26 — In Blushlab's Makeup Studio, paint the face with your finger using five brushes.
 - [Build one look in order](https://blushlab.ipe.rest/journal/build-a-look-in-order/) — 2026-12-25 — In Blushlab's Makeup Studio, stack tools one step at a time to build a single look.
 - [A light blush and a strong blush on your photo](https://blushlab.ipe.rest/journal/my-face-blush-test/) — 2026-12-24 — In Blushlab's My Face, compare a light blush and a stronger one on your own photo.
 - [Shadow at two depths](https://blushlab.ipe.rest/journal/eyeshadow-depth/) — 2026-12-23 — In Blushlab, compare a light eyeshadow with a deeper one on the same look.
@@ -51,6 +52,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (한국어)
 
+- [손가락 브러시로 칠하기](https://blushlab.ipe.rest/ko/journal/finger-brush-mode/) — 2026-12-26 — 블러쉬랩의 메이크업 스튜디오에서 다섯 가지 브러시로 손가락으로 얼굴을 칠해 보세요.
 - [순서대로 한 룩 쌓기](https://blushlab.ipe.rest/ko/journal/build-a-look-in-order/) — 2026-12-25 — 블러쉬랩의 메이크업 스튜디오에서 도구를 한 단계씩 쌓아 한 룩을 만들어 보세요.
 - [내 사진에 연한 블러셔와 진한 블러셔](https://blushlab.ipe.rest/ko/journal/my-face-blush-test/) — 2026-12-24 — 블러쉬랩의 내 얼굴 모드에서 내 사진에 연한 블러셔와 진한 블러셔를 비교해 보세요.
 - [옅은 아이섀도, 깊은 아이섀도](https://blushlab.ipe.rest/ko/journal/eyeshadow-depth/) — 2026-12-23 — 블러쉬랩에서 같은 화장에 옅은 아이섀도와 깊은 아이섀도를 비교해 보세요.

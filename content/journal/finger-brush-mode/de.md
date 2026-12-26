@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-26T12:15+09:00
 ---
 Im Bereich Pinsel des Make-up-Studios von Blushlab malst du das Gesicht direkt mit dem Finger. Es gibt fünf Pinsel: Rouge-Pinsel, Lidschatten-Pinsel, Lippenpinsel, Schwamm und Airbrush. Daneben hast du Radierer, Rückgängig, Striche löschen und einen Größenregler. Wie der Hinweis sagt, reibst du den Finger über das Gesicht, um zu malen, und nichts außerhalb des Gesichts wird bemalt. Blushlab wird für iOS und Android entwickelt.
 

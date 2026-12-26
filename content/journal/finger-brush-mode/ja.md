@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-26T12:15+09:00
 ---
 Blushlabのメイクスタジオの「ブラシ」パートでは、指で顔に直接塗れます。ブラシは5種類で、チークブラシ、シャドウブラシ、リップブラシ、スポンジ、エアブラシです。ほかに消しゴム、元に戻す、「塗ったものを消す」、サイズのスライダーがあります。ヒントのとおり、顔の上で指をこすって塗り、顔の外は塗られません。BlushlabはiOSとAndroid向けに開発中です。
 

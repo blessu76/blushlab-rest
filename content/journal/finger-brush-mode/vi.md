@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-26T12:15+09:00
 ---
 Trong phần Cọ vẽ của Studio trang điểm Blushlab, bạn vẽ trực tiếp lên khuôn mặt bằng ngón tay. Có năm loại cọ: cọ má hồng, cọ mắt, cọ môi, mút và súng phun. Bên cạnh đó có tẩy, hoàn tác, xóa nét vẽ và thanh trượt kích thước. Như gợi ý, bạn miết ngón tay lên khuôn mặt để vẽ, và phần ngoài khuôn mặt không bị vẽ. Blushlab đang được phát triển cho iOS và Android.
 

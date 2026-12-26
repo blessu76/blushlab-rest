@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-26T12:15+09:00
 ---
 En la sección Pincel del Estudio de maquillaje de Blushlab, pintas la cara directamente con el dedo. Hay cinco pinceles: pincel de colorete, pincel de sombra, pincel de labios, esponja y aerógrafo. Junto a ellos tienes borrador, deshacer, borrar trazos y un control de tamaño. Como dice la pista, frotas el dedo sobre la cara para pintar, y nada fuera de la cara se pinta. Blushlab está en desarrollo para iOS y Android.
 

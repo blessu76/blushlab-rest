@@ -6,6 +6,7 @@ lang: en
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-24
+published: 2026-12-26T12:15+09:00
 ---
 In Makeup Studio's Brush part, you paint the face directly with your finger. There are five brushes: Blush brush, Shadow brush, Lip brush, Sponge and Airbrush. Alongside them you have Brush eraser, Undo, Clear strokes and a Size slider. As the hint says, you rub your finger over the face to paint, and nothing outside the face is painted. Blushlab is in development for iOS and Android.
 
