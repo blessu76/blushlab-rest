@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-27T14:00+09:00
 ---
 Studio rias menampilkan lencana kecil di atas tampilanmu berisi nama gaya dan sebuah angka. Gayanya salah satu dari empat: Murni, Chic, Lovely, dan Punk. Setiap alat dan pilihan yang kamu pakai mencondongkan tampilan ke satu gaya atau lebih, dan gaya dengan bobot terbesar yang ditampilkan. Ketuk lencana untuk membuka Look hari ini dan membandingkan keempat gaya. Sebelum kamu melukis apa pun, tulisannya "Belum ada yang dipakai". Blushlab sedang dikembangkan untuk iOS dan Android.
 

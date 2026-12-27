@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-27T14:00+09:00
 ---
 美妝工作室會在你的造型上顯示一個小徽章，寫著風格名稱和一個數字。風格是四種之一：清純、時髦、甜美與龐克。你使用的每個工具和選項，都會讓造型偏向一種或多種風格，比重最大的風格就會顯示出來。點一下徽章即可打開「今日造型」，比較四種風格。還沒塗任何東西時，會顯示「還沒有上妝」。Blushlab 正在為 iOS 和 Android 開發。
 
