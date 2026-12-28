@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-28T16:45+09:00
 ---
 O Estúdio de maquiagem tem um botão Look aleatório. Ao pressioná-lo, o app escolhe uma cor para cada ferramenta na sua paleta e também escolhe opções de estilo, como Fosco ou Brilhante. Você ganha um look completo em um toque, pronto para manter ou mudar passo a passo. Blushlab está em desenvolvimento para iOS e Android.
 

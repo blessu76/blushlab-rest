@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-28T16:45+09:00
 ---
 メイクスタジオにはランダムルックのボタンがあります。押すと、道具ごとにパレットから色をひとつ選び、マットやグロッシーなどのスタイルの選択肢も選びます。一度のタップでルックが一通りでき、そのまま使うも、少しずつ変えるも自由です。BlushlabはiOSとAndroid向けに開発中です。
 

@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-28T16:45+09:00
 ---
 Studio rias memiliki tombol Tampilan acak. Tekan tombol itu dan aplikasi memilih satu warna untuk setiap alat dari paletnya, dan juga memilih pilihan gaya seperti Matte atau Mengilap. Kamu mendapat tampilan lengkap dalam satu ketukan, siap dipakai atau diubah langkah demi langkah. Blushlab sedang dikembangkan untuk iOS dan Android.
 

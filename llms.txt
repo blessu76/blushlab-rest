@@ -27,6 +27,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (English)
 
+- [One button: Random look](https://blushlab.ipe.rest/journal/random-look-button/) — 2026-12-28 — In Blushlab's Makeup Studio, the Random look button picks a new look for you.
 - [Today's look: a score and four styles](https://blushlab.ipe.rest/journal/glow-score-four-styles/) — 2026-12-27 — In Blushlab's Makeup Studio, a badge shows one of four styles and a score for your look.
 - [Paint with a finger brush](https://blushlab.ipe.rest/journal/finger-brush-mode/) — 2026-12-26 — In Blushlab's Makeup Studio, paint the face with your finger using five brushes.
 - [Build one look in order](https://blushlab.ipe.rest/journal/build-a-look-in-order/) — 2026-12-25 — In Blushlab's Makeup Studio, stack tools one step at a time to build a single look.
@@ -53,6 +54,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (한국어)
 
+- [버튼 하나로 랜덤 룩](https://blushlab.ipe.rest/ko/journal/random-look-button/) — 2026-12-28 — 블러쉬랩의 메이크업 스튜디오에서 랜덤 룩 버튼이 새 룩을 골라 줘요.
 - [오늘의 룩: 점수와 네 가지 스타일](https://blushlab.ipe.rest/ko/journal/glow-score-four-styles/) — 2026-12-27 — 블러쉬랩의 메이크업 스튜디오에서는 배지에 네 가지 스타일 중 하나와 룩 점수가 나와요.
 - [손가락 브러시로 칠하기](https://blushlab.ipe.rest/ko/journal/finger-brush-mode/) — 2026-12-26 — 블러쉬랩의 메이크업 스튜디오에서 다섯 가지 브러시로 손가락으로 얼굴을 칠해 보세요.
 - [순서대로 한 룩 쌓기](https://blushlab.ipe.rest/ko/journal/build-a-look-in-order/) — 2026-12-25 — 블러쉬랩의 메이크업 스튜디오에서 도구를 한 단계씩 쌓아 한 룩을 만들어 보세요.

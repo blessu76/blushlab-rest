@@ -6,6 +6,7 @@ lang: ko
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-24
+published: 2026-12-28T16:45+09:00
 ---
 메이크업 스튜디오에는 랜덤 룩 버튼이 있어요. 누르면 앱이 도구마다 팔레트에서 색을 하나 뽑고, 매트나 글로시 같은 스타일 선택지도 함께 뽑아요. 한 번에 룩 하나가 완성되고, 그대로 두거나 단계별로 바꿀 수 있어요. 블러쉬랩은 iOS와 Android용으로 개발 중입니다.
 

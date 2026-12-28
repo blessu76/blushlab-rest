@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-28T16:45+09:00
 ---
 Studio trang điểm có nút Phong cách ngẫu nhiên. Nhấn nút đó, ứng dụng chọn một màu cho mỗi công cụ từ bảng màu, và cũng chọn các tùy chọn phong cách như Lì hay Bóng. Bạn có một look hoàn chỉnh chỉ với một lần chạm, sẵn sàng để giữ hoặc đổi từng bước. Blushlab đang được phát triển cho iOS và Android.
 

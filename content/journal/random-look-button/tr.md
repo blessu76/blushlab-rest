@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-28T16:45+09:00
 ---
 Makyaj stüdyosunda bir Rastgele görünüm düğmesi vardır. Ona bastığında uygulama her araç için paletinden bir renk seçer ve Mat veya Parlak gibi stil seçeneklerini de seçer. Tek dokunuşta tam bir görünüm elde edersin; olduğu gibi bırak ya da adım adım değiştir. Blushlab, iOS ve Android için geliştiriliyor.
 

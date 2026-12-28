@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-28T16:45+09:00
 ---
 Das Make-up-Studio hat einen Knopf für den Zufallslook. Drückst du ihn, wählt die App für jedes Werkzeug eine Farbe aus seiner Palette und auch Stiloptionen wie Matt oder Glänzend. So bekommst du mit einem Tippen einen fertigen Look, zum Behalten oder schrittweisen Ändern. Blushlab wird für iOS und Android entwickelt.
 

@@ -6,6 +6,7 @@ lang: en
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-24
+published: 2026-12-28T16:45+09:00
 ---
 In Makeup Studio there is a Random look button. Press it and the app picks a color for each tool from its palette, and also picks style options such as Matte or Glossy. You get a full look in one tap, ready to keep or change step by step. Blushlab is in development for iOS and Android.
 

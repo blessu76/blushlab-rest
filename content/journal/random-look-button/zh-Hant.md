@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-28T16:45+09:00
 ---
 美妝工作室裡有一個隨機造型按鈕。按下它，應用程式會為每個工具從調色盤挑一個顏色，也會挑選霧面或水潤等風格選項。一次點按就得到完整造型，可以保留，也可以逐步修改。Blushlab 正在為 iOS 和 Android 開發。
 
