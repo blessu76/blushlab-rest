@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-29T12:45+09:00
 ---
 Na seção Cabelo do Estúdio de maquiagem do Blushlab, você escolhe entre seis penteados: Longo, Ondulado, Chanel, Rabo de cavalo, Coque e Franja. Você também define uma cor do cabelo para cada look. A opção separada Mechas dá brilho ao cabelo. Blushlab está em desenvolvimento para iOS e Android.
 

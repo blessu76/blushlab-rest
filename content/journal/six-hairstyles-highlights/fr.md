@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-29T12:45+09:00
 ---
 Dans la section Cheveux du Studio de maquillage de Blushlab, vous choisissez parmi six coiffures : Long, Ondulé, Carré, Queue de cheval, Chignon et Frange. Vous définissez aussi une couleur de cheveux pour chaque look. L'option distincte Mèches ajoute de la brillance aux cheveux. Blushlab est en cours de développement pour iOS et Android.
 

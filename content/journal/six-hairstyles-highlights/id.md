@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-29T12:45+09:00
 ---
 Di bagian Rambut pada Studio rias Blushlab, kamu memilih dari enam gaya rambut: Panjang, Bergelombang, Bob, Kuncir kuda, Cepol, dan Poni. Kamu juga menentukan warna rambut untuk setiap tampilan. Opsi terpisah Highlight rambut menambahkan kilau pada rambut. Blushlab sedang dikembangkan untuk iOS dan Android.
 

@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-29T12:45+09:00
 ---
 Im Bereich Frisur des Make-up-Studios von Blushlab wählst du aus sechs Frisuren: Lang, Wellig, Bob, Pferdeschwanz, Dutt und Pony. Du legst außerdem eine Haarfarbe für jeden Look fest. Die eigene Option Haarsträhnen gibt dem Haar Glanz. Blushlab wird für iOS und Android entwickelt.
 

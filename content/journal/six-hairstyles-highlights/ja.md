@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-29T12:45+09:00
 ---
 Blushlabのメイクスタジオの「ヘア」パートでは、ロング、ウェーブ、ボブ、ポニーテール、お団子、前髪の6つのヘアスタイルから選びます。ルックごとにヘアカラーも決められます。ヘアハイライトをオンにすると、髪につやが加わります。BlushlabはiOSとAndroid向けに開発中です。
 

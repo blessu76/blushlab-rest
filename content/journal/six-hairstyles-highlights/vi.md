@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-29T12:45+09:00
 ---
 Trong phần Kiểu tóc của Studio trang điểm Blushlab, bạn chọn trong sáu kiểu tóc: Dài, Gợn sóng, Tóc bob, Tóc đuôi ngựa, Tóc búi và Tóc mái. Bạn cũng đặt màu tóc cho mỗi look. Tùy chọn riêng Highlight tóc giúp tóc thêm óng ả. Blushlab đang được phát triển cho iOS và Android.
 

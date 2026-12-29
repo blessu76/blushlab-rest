@@ -6,6 +6,7 @@ lang: en
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-24
+published: 2026-12-29T12:45+09:00
 ---
 In the Hair part of Makeup Studio you choose from six hairstyles: Long, Wavy, Bob, Ponytail, Bun and Bangs. You also set a Hair color for each look. A separate Hair highlights option adds shine to the hair. Blushlab is in development for iOS and Android.
 
