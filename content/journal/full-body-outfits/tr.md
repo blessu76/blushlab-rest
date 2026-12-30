@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-30T15:30+09:00
 ---
 Makyaj stüdyosu Yüzü gör ile Boydan gör arasında geçiş yapar. Boydan görünümde kıyafeti de seçersin. Bir Elbise (Mini, Elbise ya da Uzun elbise) seç ya da Üst ve altı ayır'ı açıp bir Üst (Tişört, Bluz, Crop top) ve bir Alt (Etek, Pantolon, Şort) seç. Sonra Ayakkabı seç: Spor ayakkabı, Loafer, Topuklu, Babet ya da Sandalet. Blushlab, iOS ve Android için geliştiriliyor.
 

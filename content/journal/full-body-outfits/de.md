@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-30T15:30+09:00
 ---
 Das Make-up-Studio wechselt zwischen Gesicht ansehen und Ganze Figur ansehen. In der ganzen Figur stylst du auch das Outfit. Wähle ein Kleid (Mini, Kleid oder Abendkleid), oder schalte Oberteil und Unterteil trennen ein für ein Oberteil (T-Shirt, Bluse, Crop-Top) und ein Unterteil (Rock, Hose, Shorts). Dann Schuhe: Sneaker, Loafer, Absatz, Ballerinas oder Sandalen. Blushlab wird für iOS und Android entwickelt.
 

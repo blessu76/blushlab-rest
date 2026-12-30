@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-30T15:30+09:00
 ---
 El Estudio de maquillaje alterna entre Ver rostro y Ver cuerpo entero. En cuerpo entero también vistes el conjunto. Elige un Vestido (Mini, Vestido o Traje largo), o activa Separar arriba y abajo para una Parte de arriba (Camiseta, Blusa, Top corto) y una Parte de abajo (Falda, Pantalón, Shorts). Luego elige Zapatos: Zapatillas, Mocasines, Tacones, Bailarinas o Sandalias. Blushlab está en desarrollo para iOS y Android.
 

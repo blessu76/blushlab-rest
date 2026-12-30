@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-30T15:30+09:00
 ---
 Le Studio de maquillage alterne entre Voir le visage et Voir en pied. En pied, vous composez aussi la tenue. Choisissez une Robe (Mini, Robe ou Robe longue), ou activez Séparer haut et bas pour un Haut (T-shirt, Blouse, Crop top) et un Bas (Jupe, Pantalon, Short). Puis des Chaussures : Baskets, Mocassins, Talons, Ballerines ou Sandales. Blushlab est en cours de développement pour iOS et Android.
 

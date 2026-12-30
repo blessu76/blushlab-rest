@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-30T15:30+09:00
 ---
 Studio rias berpindah antara Lihat wajah dan Lihat seluruh badan. Di seluruh badan, kamu juga menata pakaiannya. Pilih Gaun (Mini, Gaun, atau Gaun panjang), atau nyalakan Pisahkan atasan & bawahan untuk Atasan (Kaus, Blus, Crop top) dan Bawahan (Rok, Celana panjang, Celana pendek). Lalu pilih Sepatu: Sepatu kets, Sepatu loafer, Hak tinggi, Flat, atau Sandal. Blushlab sedang dikembangkan untuk iOS dan Android.
 

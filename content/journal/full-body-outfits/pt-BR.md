@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-30T15:30+09:00
 ---
 O Estúdio de maquiagem alterna entre Ver rosto e Ver corpo inteiro. No corpo inteiro você também monta a roupa. Escolha um Vestido (Mini, Vestido ou Vestido longo), ou ative Separar parte de cima e de baixo para uma Parte de cima (Camiseta, Blusa, Cropped) e uma Parte de baixo (Saia, Calça, Shorts). Depois escolha os Sapatos: Tênis, Mocassim, Salto, Sapatilha ou Sandália. Blushlab está em desenvolvimento para iOS e Android.
 

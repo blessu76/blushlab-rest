@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-30T15:30+09:00
 ---
 美妝工作室可以在「查看臉部」與「查看全身」之間切換。在全身模式中，你也能搭配服裝。選擇洋裝（迷你、洋裝或長裙），或開啟「上下身分開」，搭配上衣（T恤、襯衫、短版上衣）與下身（半身裙、長褲、短褲）。接著挑選鞋子：運動鞋、樂福鞋、高跟鞋、平底鞋或涼鞋。Blushlab 正在為 iOS 和 Android 開發。
 
