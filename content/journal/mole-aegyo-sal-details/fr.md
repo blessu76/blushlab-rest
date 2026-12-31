@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-31T13:30+09:00
 ---
 Le Studio de maquillage de Blushlab a de petits détails qui changent un look. Le Grain de beauté sous l'œil peut être Aucun, Gauche, Droite ou Les deux. L'Aegyo-sal (poche sous l'œil) donne le léger bombé sous l'œil. Pour les lèvres, il y a quatre finis : Mat, Brillant, Teinté et Dégradé. Blushlab est en cours de développement pour iOS et Android.
 

@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-31T13:30+09:00
 ---
 Blushlab 的美妝工作室有能改變造型的小細節。眼下痣可以選無、左、右或兩側。臥蠶為眼下加上柔和的澎潤感。唇部有四種質地：霧面、水潤、染唇與漸層。Blushlab 正在為 iOS 和 Android 開發。
 

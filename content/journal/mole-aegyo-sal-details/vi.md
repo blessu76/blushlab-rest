@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-31T13:30+09:00
 ---
 Studio trang điểm của Blushlab có những chi tiết nhỏ làm thay đổi một look. Nốt ruồi dưới mắt có thể là Không, Trái, Phải hoặc Cả hai. Bọng mắt cười tạo phần đầy mềm mại dưới mắt. Với môi có bốn lớp hoàn thiện: Lì, Bóng, Tint và Ombre. Blushlab đang được phát triển cho iOS và Android.
 

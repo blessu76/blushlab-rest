@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-31T13:30+09:00
 ---
 Blushlab'ın Makyaj stüdyosunda bir görünümü değiştiren küçük detaylar var. Göz altı beni Yok, Sol, Sağ ya da İkisi olabilir. Aegyo-sal (göz altı kabarıklığı) göz altına yumuşak bir dolgunluk verir. Dudaklar için dört bitiş var: Mat, Parlak, Tint ve Degrade. Blushlab, iOS ve Android için geliştiriliyor.
 

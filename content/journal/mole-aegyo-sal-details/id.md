@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-31T13:30+09:00
 ---
 Studio rias Blushlab punya detail kecil yang mengubah tampilan. Tahi lalat bawah mata bisa Tidak ada, Kiri, Kanan, atau Keduanya. Aegyo-sal (kantung mata manis) memberi tonjolan lembut di bawah mata. Untuk bibir ada empat hasil akhir: Matte, Mengilap, Tint, dan Gradasi. Blushlab sedang dikembangkan untuk iOS dan Android.
 

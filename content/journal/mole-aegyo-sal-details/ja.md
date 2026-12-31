@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-31T13:30+09:00
 ---
 Blushlabのメイクスタジオには、ルックを変える小さなディテールがあります。涙ぼくろは、なし、左、右、両方から選べます。涙袋は目の下のやわらかなふくらみを加えます。唇にはマット、グロッシー、ティント、グラデの4つの仕上げがあります。BlushlabはiOSとAndroid向けに開発中です。
 

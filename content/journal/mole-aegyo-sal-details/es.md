@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-31T13:30+09:00
 ---
 El Estudio de maquillaje de Blushlab tiene pequeños detalles que cambian un look. El Lunar bajo el ojo puede ser Ninguno, Izquierda, Derecha o Ambos. Aegyo-sal (bolsita del ojo) da el suave volumen bajo el ojo. Para los labios hay cuatro acabados: Mate, Brillante, Tinte y Degradado. Blushlab está en desarrollo para iOS y Android.
 

@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-24
+published: 2026-12-31T13:30+09:00
 ---
 Das Make-up-Studio von Blushlab hat kleine Details, die einen Look verändern. Der Leberfleck unter dem Auge kann Keiner, Links, Rechts oder Beide sein. Aegyo-sal (Augenpölsterchen) gibt die weiche Wölbung unter dem Auge. Für die Lippen gibt es vier Finishes: Matt, Glänzend, Getönt und Verlauf. Blushlab wird für iOS und Android entwickelt.
 

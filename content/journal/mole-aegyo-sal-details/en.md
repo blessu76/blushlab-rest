@@ -6,6 +6,7 @@ lang: en
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-24
+published: 2026-12-31T13:30+09:00
 ---
 Makeup Studio has small details that change a look. Under-eye mole can be None, Left, Right or Both. Aegyo-sal (under-eye puff) adds the soft puff under the eye. For the lips there are four finishes: Matte, Glossy, Tint and Gradient. Blushlab is in development for iOS and Android.
 
