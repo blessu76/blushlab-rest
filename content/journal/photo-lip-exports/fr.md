@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-30
+published: 2027-01-01T17:00+09:00
 ---
 Dans « Mon visage », cadrez la photo et touchez « Commencer le maquillage ». Dans « Lèvres », choisissez une première teinte et touchez « Enregistrer ». Une fois l’enregistrement confirmé, changez de teinte sur le même écran et enregistrez à nouveau. Blushlab est en cours de développement pour iOS et Android.
 

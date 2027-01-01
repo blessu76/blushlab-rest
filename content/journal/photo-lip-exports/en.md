@@ -6,6 +6,7 @@ lang: en
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-30
+published: 2027-01-01T17:00+09:00
 ---
 In My face, line up your photo and tap Start makeup. Open Lips, pick your first shade and tap Save. Once you see the save confirmation, choose another shade on the same screen and save again. Blushlab is in development for iOS and Android.
 

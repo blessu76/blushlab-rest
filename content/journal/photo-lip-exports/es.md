@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-30
+published: 2027-01-01T17:00+09:00
 ---
 En Mi rostro, alinea la foto y toca «Empezar a maquillar». En «Labios», elige el primer tono y toca «Guardar». Cuando aparezca el aviso de que se ha guardado la imagen, cambia de tono en la misma pantalla y vuelve a guardar. Blushlab está en desarrollo para iOS y Android.
 

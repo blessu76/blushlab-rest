@@ -27,6 +27,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (English)
 
+- [Save two lip colors on the same photo](https://blushlab.ipe.rest/journal/photo-lip-exports/) — 2027-01-01 — Change just the lip color in Blushlab and compare the two PNGs in your device’s photo library.
 - [Under-eye details and lip finish](https://blushlab.ipe.rest/journal/mole-aegyo-sal-details/) — 2026-12-31 — In Blushlab's Makeup Studio, small touches: an under-eye mole, aegyo-sal and lip finish.
 - [Head-to-toe outfits](https://blushlab.ipe.rest/journal/full-body-outfits/) — 2026-12-30 — In Blushlab's Makeup Studio, dress the whole figure: dress or top and bottom, plus shoes.
 - [Six hairstyles and highlights](https://blushlab.ipe.rest/journal/six-hairstyles-highlights/) — 2026-12-29 — In Blushlab's Makeup Studio, pick from six hairstyles and add highlights.
@@ -57,6 +58,7 @@ Blushlab is a casual makeup game by ipe() (https://ipe.rest/). It is in developm
 
 ## Journal posts (한국어)
 
+- [같은 사진에 립 컬러 두 가지 저장하기](https://blushlab.ipe.rest/ko/journal/photo-lip-exports/) — 2027-01-01 — 블러쉬랩에서 립 컬러만 바꿔 저장한 PNG 두 장을 기기 사진첩에서 비교해 보세요.
 - [눈밑 디테일과 립 마무리](https://blushlab.ipe.rest/ko/journal/mole-aegyo-sal-details/) — 2026-12-31 — 블러쉬랩의 메이크업 스튜디오에서 작은 디테일: 눈밑 점, 애교살, 립 마무리.
 - [머리부터 발끝까지 코디](https://blushlab.ipe.rest/ko/journal/full-body-outfits/) — 2026-12-30 — 블러쉬랩의 메이크업 스튜디오에서 전신을 코디해 보세요. 드레스 또는 상의·하의, 그리고 신발.
 - [헤어스타일 여섯 가지와 하이라이트](https://blushlab.ipe.rest/ko/journal/six-hairstyles-highlights/) — 2026-12-29 — 블러쉬랩의 메이크업 스튜디오에서 여섯 가지 헤어스타일을 고르고 헤어 하이라이트를 더해 보세요.

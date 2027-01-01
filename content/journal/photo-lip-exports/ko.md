@@ -6,6 +6,7 @@ lang: ko
 category: design
 keywords: Blushlab
 copy_review: iris 2026-12-30
+published: 2027-01-01T17:00+09:00
 ---
 ‘내 얼굴’에서 사진을 맞추고 ‘화장 시작’을 누르세요. ‘립’에서 첫 번째 색을 골라 ‘저장’을 눌러요. 저장 안내가 뜨면 같은 화면에서 색만 바꾸고 한 번 더 저장해요. 블러쉬랩은 iOS와 Android용으로 개발 중입니다.
 

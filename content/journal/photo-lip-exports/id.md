@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-30
+published: 2027-01-01T17:00+09:00
 ---
 Di Wajahku, atur posisi foto lalu ketuk “Mulai rias”. Buka “Bibir”, pilih warna pertama, lalu ketuk “Simpan”. Setelah muncul pemberitahuan bahwa gambar sudah tersimpan, pilih warna lain di layar yang sama dan simpan lagi. Blushlab sedang dikembangkan untuk iOS dan Android.
 

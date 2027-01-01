@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-30
+published: 2027-01-01T17:00+09:00
 ---
 Trong mục “Khuôn mặt tôi”, căn ảnh rồi nhấn “Bắt đầu trang điểm”. Mở mục “Môi”, chọn màu son đầu tiên rồi nhấn “Lưu”. Khi thấy thông báo đã lưu ảnh, hãy đổi màu son ngay trên màn hình đó và lưu lần nữa. Blushlab đang được phát triển cho iOS và Android.
 

@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-30
+published: 2027-01-01T17:00+09:00
 ---
 Em Meu rosto, alinhe a foto e toque em “Começar a maquiar”. Abra “Lábios”, escolha a primeira cor e toque em “Salvar”. Quando aparecer a confirmação, troque a cor nessa mesma tela e salve de novo. Blushlab está em desenvolvimento para iOS e Android.
 

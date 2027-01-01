@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-30
+published: 2027-01-01T17:00+09:00
 ---
 在「我的臉」裡對齊照片，點選「開始上妝」。打開「嘴唇」，選好第一個顏色後點選「儲存」。看到儲存成功的提示後，在同一個畫面換個顏色，再存一次。 Blushlab 正在為 iOS 和 Android 開發。
 

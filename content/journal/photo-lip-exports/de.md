@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-30
+published: 2027-01-01T17:00+09:00
 ---
 Richte dein Foto unter „Mein Gesicht“ aus und tippe auf „Make-up starten“. Wähle unter „Lippen“ den ersten Farbton und tippe auf „Sichern“. Warte auf die Bestätigung, wähle dann auf demselben Bildschirm einen anderen Ton und sichere das Bild erneut. Blushlab wird für iOS und Android entwickelt.
 

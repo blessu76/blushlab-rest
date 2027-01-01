@@ -7,6 +7,7 @@ category: design
 keywords: Blushlab
 translation_of: en
 copy_review: iris 2026-12-30
+published: 2027-01-01T17:00+09:00
 ---
 「自分の顔」で写真の位置を合わせて「メイク開始」をタップします。「リップ」で最初の色を選んで「保存」をタップ。保存完了のメッセージが出たら、同じ画面で色だけを変えてもう一度保存します。BlushlabはiOSとAndroid向けに開発中です。
 
